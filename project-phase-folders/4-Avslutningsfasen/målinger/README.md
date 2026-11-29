@@ -160,7 +160,8 @@ serveren slipper TLS, Vercels CDN og omveien til `raw.githubusercontent.com` for
 
 ### Utkast til avvik for SM-12
 
-*Utkast 2026-11-20, til gruppa. Fristen for å avgjøre er 25.11.*
+*Utkast 2026-11-20. Godkjent av gruppa på møtet 2026-11-23
+([referat](../../3-Gjennomføringsfasen/møtereferater/2026-11-23-møtereferat.md)).*
 
 > **SM-12 (Må ha): kartet er interaktivt innen 3 s på en mobil over 4G.** Kravet er ikke nådd på mobilprofilen.
 >

@@ -75,7 +75,7 @@
 - [x] 2026-11-14 [prd-tilbakemelding](985-2026-11-14-22-57-22-prd-tilbakemelding.md) — EXPERIENCE.md: beskriv den minimale brukertesten for SM-3 (minst tre personer) (løst 2026-11-14: PR #100)
 - [x] 2026-11-14 [prd-tilbakemelding](985-2026-11-14-22-57-22-prd-tilbakemelding.md) — Sett Story 3.9 til done i sprint-status.yaml og oppdater «Hvor er vi nå?» i fremdriftsplanen (PR #85 er merget) (løst 2026-11-14: PR #100)
 - [x] 2026-11-14 [prd-tilbakemelding](985-2026-11-14-22-57-22-prd-tilbakemelding.md) — PR #83 trenger ny godkjenning på flettecommiten 6d7b8a7 før merge (løst 2026-11-15: merget)
-- [ ] 2026-11-14 [prd-tilbakemelding](985-2026-11-14-22-57-22-prd-tilbakemelding.md) — Gruppa bekrefter PRD-beslutning 1–6 fra 2026-11-14 på neste møte
+- [x] 2026-11-14 [prd-tilbakemelding](985-2026-11-14-22-57-22-prd-tilbakemelding.md) — Gruppa bekrefter PRD-beslutning 1–6 fra 2026-11-14 på neste møte (løst 2026-11-29)
 - [x] 2026-11-14 [prd-tilbakemelding](985-2026-11-14-22-57-22-prd-tilbakemelding.md) — Sluttrapport og presentasjon (F5, forslag 2026-11-23) er ikke startet (løst 2026-11-15: skjelett til sluttrapporten, se [sluttrapport-skjelett](981-2026-11-15-16-11-06-sluttrapport-skjelett.md); presentasjonen er ikke startet)
 - [x] 2026-11-15 [status-og-merge-1-8b](984-2026-11-15-15-13-01-status-og-merge-1-8b.md) — Gruppa vedtar nye datoer for kodefrys og brukertest, så tidslinjen og milepæler.md kan oppdateres (løst 2026-11-15: forslag lagt inn, se [brukertest-materiell](983-2026-11-15-15-34-15-brukertest-materiell.md))
 - [x] 2026-11-15 [brukertest-materiell](983-2026-11-15-15-34-15-brukertest-materiell.md) — Gruppa bekrefter datoforslagene (ingen nye stories etter 16.11, brukertest 17.–19.11, kodefrys 21.11) og bytter «forslag» med «vedtatt» (løst 2026-11-18: erstattet av vedtaket om kodefrys 28.11)
@@ -107,8 +107,9 @@
 - [x] 2026-11-19 [overvaaking-oppsett](975-2026-11-19-23-40-00-overvaaking-oppsett.md) — Etter merge: ny prompt i rutinen trig_01KqK786NUhCuEwP1JzeDDQJ, slå den på, kjør de fire prøvene og legg lenken til issuet i fremdriftsplan.md (løst 2026-11-20)
 - [ ] 2026-11-19 [overvaaking-oppsett](975-2026-11-19-23-40-00-overvaaking-oppsett.md) — Sluttrapporten: agenten når ikke nettsiden fra skymiljøet og ser ikke om siden er nede etter en vellykket publisering
 - [ ] 2026-11-20 [overvaaking-oppsett](975-2026-11-19-23-40-00-overvaaking-oppsett.md) — Overvåkingen varsler bare Aksel (push). Hvis organisasjonen gir Claude-appen skrivetilgang til issues, lager agenten issuene selv uten endring
-- [ ] 2026-11-20 [ytelse-mobil](974-2026-11-20-11-30-00-ytelse-mobil.md) — Gruppa avgjør avviket for SM-12 (utkast i målinger/README.md) innen 25.11
+- [x] 2026-11-20 [ytelse-mobil](974-2026-11-20-11-30-00-ytelse-mobil.md) — Gruppa avgjør avviket for SM-12 (utkast i målinger/README.md) innen 25.11 (løst 2026-11-29)
 - [x] 2026-11-20 [ytelse-mobil](974-2026-11-20-11-30-00-ytelse-mobil.md) — Mål den publiserte siden på nytt etter merge, og oppdater sluttrapporten §3.2 med tallene fra 20.11 (målt 2026-11-29; §3.2 overtatt av gruppa)
 - [x] 2026-11-20 [ytelse-mobil](974-2026-11-20-11-30-00-ytelse-mobil.md) — Correct-course-forslag om kartet på små telefoner (ca. 60 px over Filter-arket) til gruppemøtet (løst 2026-11-29)
-- [ ] 2026-11-29 [ytelse-mobil](974-2026-11-20-11-30-00-ytelse-mobil.md) — Referatet fra 23.11: fyll inn sak 1, 3, 6, 7, oppmøte og klokkeslett
+- [x] 2026-11-29 [ytelse-mobil](974-2026-11-20-11-30-00-ytelse-mobil.md) — Referatet fra 23.11: fyll inn sak 1, 3, 6, 7, oppmøte og klokkeslett (løst 2026-11-29)
 - [ ] 2026-11-29 [ytelse-mobil](974-2026-11-20-11-30-00-ytelse-mobil.md) — Sluttrapporten (gruppa): SM-1/SM-12 fra 29.11 i §3.2, avviket for SM-12, og tabbe-rekkefølgen på mobil som bevisst avvik (Joseph)
+- [ ] 2026-11-29 [ytelse-mobil](974-2026-11-20-11-30-00-ytelse-mobil.md) — Avklar hvem av Joseph, Kelly og Sena som skriver hvilke kapitler i sluttrapporten
