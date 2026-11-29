@@ -35,3 +35,10 @@ Sluttrapporten er ikke rørt.
 for SM-12 er merket som godkjent. Oppmøtet, klokkeslettet, kapittelfordelingen og hvem som tar telefonmålingen, er
 ikke ført inn, fordi de ikke ble oppgitt.
 **Hva vi gjorde med det:** brukt.
+
+### 4
+> ihone 17 pro, safari, 5g, 4sek , målt flere ganger, telte sek inni meg, 28.11.26
+
+**Svar (kort):** Målingen er ført inn i `målinger/README.md`, i avviket for SM-12, i referatet og i fremdriftsplanen.
+Forbeholdene står ved tallet: sekundene er telt i hodet, og telefonen er en toppmodell på 5G.
+**Hva vi gjorde med det:** brukt.
