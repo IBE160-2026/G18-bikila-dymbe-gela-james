@@ -1,5 +1,8 @@
 # Møtereferat — 2026-11-23 *(utkast og saksliste, kl. __:__)*
 
+> **Delvis utfylt 29.11 av Aksel med Claude Code.** Sak 2 (beslutningen) og status på sak 4 og 5 er ført inn. Sak 1,
+> 3, 6 og 7, oppmøtet og klokkeslettet mangler fortsatt og fylles inn av gruppa.
+
 **Til stede:** Aksel, Joseph, Kelly og Sena *(bekreftes på møtet)*
 **Fravær:**
 
@@ -13,7 +16,8 @@
    ([#125](https://github.com/IBE160-2026/G18-bikila-dymbe-gela-james/pull/125)). Aksel foreslår løsning 1 (kartet
    før «Best akkurat nå» på mobil), og avvik som reserve hvis den ikke er merget innen 26.11. Løsningen er bygget i
    [#127](https://github.com/IBE160-2026/G18-bikila-dymbe-gela-james/pull/127) og godkjent av Joseph (291 px synlig kart).
-   Beslutning: ______ · Ansvarlig: ______
+   Beslutning: **løsning 1 er godkjent.** #125 og #127 ble merget 29.11, etter kodefrysen 28.11, med Aksels
+   godkjenning. · Ansvarlig: Aksel
 3. **PRD-beslutningene fra 14.11 (8 min).** Aksel tok dem alene på grunn av fristen
    ([endringsforslag](../../../project-workspace/planning-artifacts/sprint-change-proposal-2026-11-14-prd-tilbakemelding.md)).
    Ja eller nei til hver:
@@ -33,11 +37,16 @@
    - d. **Referatet fra 1.11:** skrevet av Joseph
      ([#128](https://github.com/IBE160-2026/G18-bikila-dymbe-gela-james/pull/128), merget 22.11).
 
-   Status per punkt: ______ · Ny frist: ______
+   Status per punkt (29.11):
+   - a. Gjort: Kelly godkjente #113, #114 og #116 den 21.11.
+   - b. Tidspunktet for #113 står i `resultater.md` (#129). Sammenligningen med D6s observasjonsskjema er ikke ført inn.
+   - c. Sena har lukket alle sju punktene i `.logs/missbikila/issues.md` (#132, 23.11). Joseph har 19 åpne punkter og
+     Aksel 40.
+   - d. Gjort: referatet fra 1.11 er merget (#128, 22.11).
 5. **GitHub-kontoene og review (3 min).** `Missbikila` og `SenaBikila` står som collaborators, men ingen av dem er på
    lista over bidragsytere. `Kellygela1` står der. Kellys godkjenninger vises fra 21.11 (#113, #114 og #116), men
    Senas konto har ennå ingen synlig review. Hva svarer GitHub Support? Fram til kodefrysen er Joseph reviewer.
-   Status: ______
+   Status (29.11): Kellys godkjenninger vises fra 21.11. `SenaBikila` merget #132 den 23.11, men har ingen synlig review.
 6. **Sluttrapporten (9 min).** [Skjelettet](../../4-Avslutningsfasen/SnowFinder-Sluttrapport.md) har §1–10. Den skal ha
    med:
    - Bårds to refleksjonsspørsmål (krav som er endret uten brukersamtale, og når kompleksiteten i FR-2 ble for
@@ -51,7 +60,7 @@
 
 ## Beslutninger
 
--
+- Løsning 1 for kartet på små telefoner er godkjent (sak 2). Ført inn 29.11.
 
 ## Oppgaver til neste møte
 

@@ -21,7 +21,10 @@ på møtet. Oppdater statusen når et steg er ferdig.
   På mobil kommer kartet før «Best akkurat nå», og synlig kart på 375 × 667 går fra 59 til 291 px
   ([målinger](../4-Avslutningsfasen/målinger/README.md#måling-2011-kartet-på-små-telefoner-løsning-1)). PR #127 er
   godkjent av Joseph og merget 29.11, etter kodefrysen 28.11, med Aksels godkjenning.
-- Rettingen av SM-1 (PR #124) ble merget 20.11, etter review fra Joseph.
+- Rettingen av SM-1 (PR #124) ble merget 20.11, etter review fra Joseph. På den publiserte siden 29.11 er 98,3 % av
+  endringene under 500 ms (krav 95 %), og alle ti øktene holder. SM-12 er fortsatt rundt 5,8 s mot kravet på 3 s
+  ([målinger](../4-Avslutningsfasen/målinger/README.md#måling-2911-den-publiserte-siden-etter-124-og-127)).
+- Sluttrapporten skrives av de andre i gruppa.
 
 **20. november: SM-1 holder etter en retting av kartet. SM-12 holder ikke og føres trolig som avvik.**
 

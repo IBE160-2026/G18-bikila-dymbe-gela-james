@@ -326,3 +326,63 @@ Serie 2 (#124 mot #124 + løsning 1):
 10 A124 8369 112 352 1 114 14:47:25
 10 A124+L1 8469 104 336 2 114 14:48:23
 ```
+
+## Måling 29.11: den publiserte siden etter #124 og #127
+
+Målt 2026-11-29 kl. 17.52–18.01 norsk tid av Aksel med KI-assistanse (Claude Code), på den publiserte siden med
+live-data. #124 (tiltak A) og #127 (løsning 1) er merget. Profilen er den samme som over (`mal-ytelse.cjs`, 4G og
+CPU 4×).
+
+- **SM-12:** én kjøring av skriptet med 10 runder.
+- **SM-1:** 10 økter. Den første kommer fra samme kjøring, og de ni andre er egne kjøringer med én runde hver.
+
+| Når | SM-12 median (krav < 3 s) | Under 3 s | SM-1 samlet (krav 95 %) | Økter ≥ 95 % | Dårligste økt | p95, median |
+|---|---|---|---|---|---|---|
+| 20.11, før #124 | 5104 ms | 0 av 10 | 91,1 % | 3 av 10 | 74,6 % | 564 ms |
+| **29.11, etter #124 og #127** | 5768 ms | 0 av 10 | **98,3 %** | **10 av 10** | **96,5 %** | **324 ms** |
+
+**Konklusjon:**
+- **SM-1 holder på den publiserte siden:** 1121 av 1140 endringer er under 500 ms, og alle ti øktene er over 95 %.
+- **SM-12 holder fortsatt ikke.** Medianen er 5,8 s.
+  - Den første runden tok 17,8 s, trolig med kald hurtigbuffer hos Vercel eller GitHub. Den er tatt med i tallene.
+  - Medianen er litt høyere enn 20.11, men innenfor variasjonen mellom dagene. Om ettermiddagen 20.11 var lokale
+    bygg på 7,8–8,4 s.
+- Utkastet til avvik for SM-12 over gjelder fortsatt.
+
+```text
+Kjøring med 10 runder (SM-12) og økt 1 (SM-1):
+URL: https://snowfinder-seven.vercel.app/  runs: 10  CPU slowdown: 4x  2026-11-29T16:52:45.656Z
+SM-12 run 1: markers drawn and zoomable after 17842 ms (LCP 17844 ms, 300 markers, zoom ok)
+SM-12 run 2: markers drawn and zoomable after 7129 ms (LCP 7212 ms, 300 markers, zoom ok)
+SM-12 run 3: markers drawn and zoomable after 5279 ms (LCP 5272 ms, 300 markers, zoom ok)
+SM-12 run 4: markers drawn and zoomable after 5768 ms (LCP 5764 ms, 300 markers, zoom ok)
+SM-12 run 5: markers drawn and zoomable after 6203 ms (LCP 6148 ms, 300 markers, zoom ok)
+SM-12 run 6: markers drawn and zoomable after 5753 ms (LCP 5760 ms, 300 markers, zoom ok)
+SM-12 run 7: markers drawn and zoomable after 5700 ms (LCP 5684 ms, 300 markers, zoom ok)
+SM-12 run 8: markers drawn and zoomable after 5806 ms (LCP 5788 ms, 300 markers, zoom ok)
+SM-12 run 9: markers drawn and zoomable after 5967 ms (LCP 5808 ms, 300 markers, zoom ok)
+SM-12 run 10: markers drawn and zoomable after 5410 ms (LCP 5412 ms, 300 markers, zoom ok)
+SM-12: median 5768 ms, worst 17842 ms, under 3000 ms in 0/10
+SM-1 changes made: {"slider":80,"hurtigvalg":2,"sok":32}; 114 in all, 119 of them took 16 ms or more
+SM-1: p50 96 ms, p95 368 ms, max 1528 ms, 2 of 114 changes at or over 500 ms (the rest under 16 ms count as under 500)
+
+Økt 2–10 (én runde hver, nummer og klokkeslett først):
+2 17:55 SM-12 run 1: markers drawn and zoomable after 9374 ms (LCP 9352 ms, 300 markers, zoom ok)
+2 17:55 SM-1: p50 72 ms, p95 328 ms, max 696 ms, 3 of 114 changes at or over 500 ms (the rest under 16 ms count as under 500)
+3 17:56 SM-12 run 1: markers drawn and zoomable after 5635 ms (LCP 5576 ms, 300 markers, zoom ok)
+3 17:56 SM-1: p50 64 ms, p95 200 ms, max 600 ms, 2 of 114 changes at or over 500 ms (the rest under 16 ms count as under 500)
+4 17:56 SM-12 run 1: markers drawn and zoomable after 6205 ms (LCP 6208 ms, 300 markers, zoom ok)
+4 17:56 SM-1: p50 72 ms, p95 352 ms, max 552 ms, 1 of 114 changes at or over 500 ms (the rest under 16 ms count as under 500)
+5 17:57 SM-12 run 1: markers drawn and zoomable after 5061 ms (LCP 5000 ms, 300 markers, zoom ok)
+5 17:57 SM-1: p50 72 ms, p95 320 ms, max 656 ms, 2 of 114 changes at or over 500 ms (the rest under 16 ms count as under 500)
+6 17:58 SM-12 run 1: markers drawn and zoomable after 5350 ms (LCP 5348 ms, 300 markers, zoom ok)
+6 17:58 SM-1: p50 72 ms, p95 392 ms, max 784 ms, 4 of 114 changes at or over 500 ms (the rest under 16 ms count as under 500)
+7 17:59 SM-12 run 1: markers drawn and zoomable after 5350 ms (LCP 5352 ms, 300 markers, zoom ok)
+7 17:59 SM-1: p50 72 ms, p95 320 ms, max 520 ms, 1 of 114 changes at or over 500 ms (the rest under 16 ms count as under 500)
+8 18:00 SM-12 run 1: markers drawn and zoomable after 5439 ms (LCP 5440 ms, 300 markers, zoom ok)
+8 18:00 SM-1: p50 96 ms, p95 360 ms, max 1000 ms, 2 of 114 changes at or over 500 ms (the rest under 16 ms count as under 500)
+9 18:01 SM-12 run 1: markers drawn and zoomable after 7992 ms (LCP 7972 ms, 300 markers, zoom ok)
+9 18:01 SM-1: p50 80 ms, p95 256 ms, max 784 ms, 1 of 114 changes at or over 500 ms (the rest under 16 ms count as under 500)
+10 18:01 SM-12 run 1: markers drawn and zoomable after 5842 ms (LCP 5796 ms, 300 markers, zoom ok)
+10 18:01 SM-1: p50 64 ms, p95 264 ms, max 560 ms, 1 of 114 changes at or over 500 ms (the rest under 16 ms count as under 500)
+```
