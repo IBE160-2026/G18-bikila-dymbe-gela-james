@@ -181,8 +181,10 @@ serveren slipper TLS, Vercels CDN og omveien til `raw.githubusercontent.com` for
 >
 >   Begge er større endringer. Canvas må også ha nye E2E-tester og en ny løsning for tilgjengelighet. Det rekker vi
 >   ikke før kodefrysen 28.11.
-> - **Forbehold:** profilen er en PC med CPU-struping, ikke en ekte telefon. **SM-12 skal også måles på en ekte
->   telefon i mellomsegmentet over 4G** før avviket er endelig.
+> - **Ekte telefon (28.11):** rundt 3 s på en iPhone 17 Pro i Safari over 5G, se under. Det er på grensen, men ikke
+>   under 3 s.
+> - **Forbehold:** mobilprofilen er en PC med CPU-struping. Telefonen som ble målt, er en dyr toppmodell på 5G, ikke en
+>   telefon i mellomsegmentet over 4G som kravet gjelder. Der er tiden trolig lengre, så avviket står.
 
 ### Rådata 20.11
 
@@ -387,3 +389,18 @@ SM-1: p50 96 ms, p95 368 ms, max 1528 ms, 2 of 114 changes at or over 500 ms (th
 10 18:01 SM-12 run 1: markers drawn and zoomable after 5842 ms (LCP 5796 ms, 300 markers, zoom ok)
 10 18:01 SM-1: p50 64 ms, p95 264 ms, max 560 ms, 1 of 114 changes at or over 500 ms (the rest under 16 ms count as under 500)
 ```
+
+## Måling 28.11: SM-12 på en ekte telefon
+
+Målt 2026-11-28 av Aksel på den publiserte siden (https://snowfinder-seven.vercel.app/).
+
+| Telefon | Nettleser | Nett | Tid til kartet er interaktivt | Hvordan |
+|---|---|---|---|---|
+| iPhone 17 Pro | Safari | 5G | rundt 3 s | Telt sekunder i hodet, flere ganger. Enkelttallene er ikke notert |
+
+- **Rettet tall:** Aksel oppga først rundt 4 s og rettet det samme dag (29.11) til rundt 3 s, som er det han talte.
+- **På grensen:** SM-12 krever *under* 3 s. Rundt 3 s er på grensen, og det holder ikke med sikkerhet.
+- **Usikkert tall:** tellingen gir et anslag på omtrent ±1 s, ikke en presis måling.
+- **Ikke typisk telefon:** iPhone 17 Pro på 5G er langt raskere enn en telefon i mellomsegmentet over 4G, som kravet
+  gjelder. Mobilprofilen, som etterligner den, gir 5,8 s (29.11).
+- Avviket for SM-12 over står derfor uendret.

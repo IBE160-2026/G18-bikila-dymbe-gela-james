@@ -12,7 +12,8 @@
    [#124](https://github.com/IBE160-2026/G18-bikila-dymbe-gela-james/pull/124), som er merget 20.11. Godkjenn utkastet til
    avvik i `målinger/README.md` (frist 25.11). Hvem måler på en ekte telefon, og når?
    Beslutning: **avviket er godkjent.** På den publiserte siden 29.11 er medianen 5,8 s, og SM-1 holder (98,3 %).
-   · Ansvarlig for telefonmålingen: Aksel, før 2.12
+   · Ansvarlig for telefonmålingen: Aksel, før 2.12.
+   *Tillegg 29.11: målt 28.11 på iPhone 17 Pro, Safari og 5G, rundt 3 s. Se `målinger/README.md`.*
 2. **Kartet på små telefoner (8 min).** Bare rundt 60 px av kartet er synlig over Filter-arket på 375 × 667
    ([#125](https://github.com/IBE160-2026/G18-bikila-dymbe-gela-james/pull/125)). Aksel foreslår løsning 1 (kartet
    før «Best akkurat nå» på mobil), og avvik som reserve hvis den ikke er merget innen 26.11. Løsningen er bygget i
@@ -76,5 +77,5 @@
 | Oppgave | Ansvarlig | Frist |
 |---|---|---|
 | Sluttrapporten, med avviket for SM-12 og tallene fra 29.11 | Joseph, Kelly og Sena | 2.12 |
-| Mål SM-12 på en ekte telefon | Aksel | før 2.12 |
+| Mål SM-12 på en ekte telefon | Aksel | før 2.12. Gjort 28.11 (rundt 3 s) |
 | Generalprøve etter README på en ren maskin | gruppa | 1.12 |
