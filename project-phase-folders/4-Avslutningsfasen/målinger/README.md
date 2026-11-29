@@ -181,7 +181,8 @@ serveren slipper TLS, Vercels CDN og omveien til `raw.githubusercontent.com` for
 >
 >   Begge er større endringer. Canvas må også ha nye E2E-tester og en ny løsning for tilgjengelighet. Det rekker vi
 >   ikke før kodefrysen 28.11.
-> - **Ekte telefon (28.11):** rundt 4 s på en iPhone 17 Pro i Safari over 5G, se under. Kravet holder heller ikke der.
+> - **Ekte telefon (28.11):** rundt 3 s på en iPhone 17 Pro i Safari over 5G, se under. Det er på grensen, men ikke
+>   under 3 s.
 > - **Forbehold:** mobilprofilen er en PC med CPU-struping. Telefonen som ble målt, er en dyr toppmodell på 5G, ikke en
 >   telefon i mellomsegmentet over 4G som kravet gjelder. Der er tiden trolig lengre, så avviket står.
 
@@ -395,9 +396,10 @@ Målt 2026-11-28 av Aksel på den publiserte siden (https://snowfinder-seven.ver
 
 | Telefon | Nettleser | Nett | Tid til kartet er interaktivt | Hvordan |
 |---|---|---|---|---|
-| iPhone 17 Pro | Safari | 5G | rundt 4 s | Telt sekunder i hodet, flere ganger. Enkelttallene er ikke notert |
+| iPhone 17 Pro | Safari | 5G | rundt 3 s | Telt sekunder i hodet, flere ganger. Enkelttallene er ikke notert |
 
-- **Kravet holder ikke:** SM-12 krever under 3 s, og den raskeste telefonen vi har målt bruker rundt 4 s.
+- **Rettet tall:** Aksel oppga først rundt 4 s og rettet det samme dag (29.11) til rundt 3 s, som er det han talte.
+- **På grensen:** SM-12 krever *under* 3 s. Rundt 3 s er på grensen, og det holder ikke med sikkerhet.
 - **Usikkert tall:** tellingen gir et anslag på omtrent ±1 s, ikke en presis måling.
 - **Ikke typisk telefon:** iPhone 17 Pro på 5G er langt raskere enn en telefon i mellomsegmentet over 4G, som kravet
   gjelder. Mobilprofilen, som etterligner den, gir 5,8 s (29.11).

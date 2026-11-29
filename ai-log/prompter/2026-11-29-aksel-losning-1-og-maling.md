@@ -42,3 +42,11 @@ ikke ført inn, fordi de ikke ble oppgitt.
 **Svar (kort):** Målingen er ført inn i `målinger/README.md`, i avviket for SM-12, i referatet og i fremdriftsplanen.
 Forbeholdene står ved tallet: sekundene er telt i hodet, og telefonen er en toppmodell på 5G.
 **Hva vi gjorde med det:** brukt.
+
+### 5
+> nei endre til 3 sek
+
+**Svar (kort):** Claude spurte først om 3 s var det Aksel faktisk talte, eller om tallet skulle se bedre ut mot kravet. Et
+tall som ikke ble målt, kan ikke føres inn.
+**Hva vi gjorde med det:** Aksel svarte «telte 3sek». Tallet er rettet til rundt 3 s, og i `målinger/README.md` står det
+at det først var oppgitt som 4 s. Rundt 3 s er ikke under 3 s, så avviket står uendret.
