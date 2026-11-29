@@ -1,6 +1,7 @@
 # Endringsforslag 2026-11-20: kartet på små telefoner
 
-**Status:** forslag til gruppemøtet. **Ikke godkjent, og ingen kode er endret.**
+**Status:** godkjent. Gruppa valgte løsning 1, og den er bygget i
+[#127](https://github.com/IBE160-2026/G18-bikila-dymbe-gela-james/pull/127).
 **Laget av:** Aksel med Claude Code (`bmad-correct-course`, samlet modus).
 **Grein:** `docs/kart-sma-telefoner`.
 
@@ -114,4 +115,4 @@ Velger gruppa avvik, skrives avsnittet inn i sluttrapporten.
 | Beslutning | Dato | Av |
 |---|---|---|
 | Løsning 1, foreslått av Aksel 20.11, venter på bekreftelse på gruppemøtet 23.11. Avvik er reserven hvis løsningen ikke er merget innen 26.11 | 2026-11-20 | Aksel |
-| *(gruppas bekreftelse fylles ut på møtet 23.11)* | | |
+| Løsning 1 er godkjent av gruppa. #127 merges etter kodefrysen 28.11, med Aksels godkjenning 29.11 | 2026-11-29 | Gruppa, ført inn av Aksel |
