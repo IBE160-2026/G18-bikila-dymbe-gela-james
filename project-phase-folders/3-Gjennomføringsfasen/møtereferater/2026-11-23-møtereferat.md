@@ -1,10 +1,10 @@
 # Møtereferat — 2026-11-23
 
-> **Ført inn 29.11 av Aksel med Claude Code.** Ifølge Aksel godkjente gruppemedlemmene alle sakene muntlig. Oppmøtet,
-> klokkeslettet og hvem som tar telefonmålingen og hvilke kapitler, er ikke skrevet ned.
+> **Ført inn 29.11 av Aksel med Claude Code.** Ifølge Aksel godkjente gruppemedlemmene alle sakene muntlig. Klokkeslettet
+> og kapittelfordelingen i sluttrapporten er ikke skrevet ned.
 
-**Til stede:** ikke ført inn
-**Fravær:**
+**Til stede:** Aksel, Joseph, Kelly og Sena
+**Fravær:** ingen
 
 ## Saker *(til sammen 45 min)*
 
@@ -12,7 +12,7 @@
    [#124](https://github.com/IBE160-2026/G18-bikila-dymbe-gela-james/pull/124), som er merget 20.11. Godkjenn utkastet til
    avvik i `målinger/README.md` (frist 25.11). Hvem måler på en ekte telefon, og når?
    Beslutning: **avviket er godkjent.** På den publiserte siden 29.11 er medianen 5,8 s, og SM-1 holder (98,3 %).
-   · Ansvarlig og dato for telefonmålingen: ikke fordelt
+   · Ansvarlig for telefonmålingen: Aksel, før 2.12
 2. **Kartet på små telefoner (8 min).** Bare rundt 60 px av kartet er synlig over Filter-arket på 375 × 667
    ([#125](https://github.com/IBE160-2026/G18-bikila-dymbe-gela-james/pull/125)). Aksel foreslår løsning 1 (kartet
    før «Best akkurat nå» på mobil), og avvik som reserve hvis den ikke er merget innen 26.11. Løsningen er bygget i
@@ -59,7 +59,7 @@
    - brukertesten (SUS 88,75, og O1–O5 som ennå ikke er ført inn).
 
    Beslutning: Joseph, Kelly og Sena skriver sluttrapporten. Aksel skriver ikke. · Hvem tar hvilke kapitler, og dato
-   for første utkast: ikke ført inn
+   for første utkast: ikke avklart
 7. **Datoer (3 min).** Kodefrys 28.11, generalprøve 1.12, levering og demo 2.12. Er de fortsatt riktige? **Ja.** #127 ble merget 29.11, dagen etter kodefrysen, med
    gruppas godkjenning av løsning 1.
 
@@ -76,5 +76,5 @@
 | Oppgave | Ansvarlig | Frist |
 |---|---|---|
 | Sluttrapporten, med avviket for SM-12 og tallene fra 29.11 | Joseph, Kelly og Sena | 2.12 |
-| Mål SM-12 på en ekte telefon | ikke fordelt | før 2.12 |
+| Mål SM-12 på en ekte telefon | Aksel | før 2.12 |
 | Generalprøve etter README på en ren maskin | gruppa | 1.12 |

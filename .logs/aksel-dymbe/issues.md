@@ -112,3 +112,4 @@
 - [x] 2026-11-20 [ytelse-mobil](974-2026-11-20-11-30-00-ytelse-mobil.md) — Correct-course-forslag om kartet på små telefoner (ca. 60 px over Filter-arket) til gruppemøtet (løst 2026-11-29)
 - [x] 2026-11-29 [ytelse-mobil](974-2026-11-20-11-30-00-ytelse-mobil.md) — Referatet fra 23.11: fyll inn sak 1, 3, 6, 7, oppmøte og klokkeslett (løst 2026-11-29)
 - [ ] 2026-11-29 [ytelse-mobil](974-2026-11-20-11-30-00-ytelse-mobil.md) — Sluttrapporten (gruppa): SM-1/SM-12 fra 29.11 i §3.2, avviket for SM-12, og tabbe-rekkefølgen på mobil som bevisst avvik (Joseph)
+- [ ] 2026-11-29 [ytelse-mobil](974-2026-11-20-11-30-00-ytelse-mobil.md) — Avklar hvem av Joseph, Kelly og Sena som skriver hvilke kapitler i sluttrapporten
