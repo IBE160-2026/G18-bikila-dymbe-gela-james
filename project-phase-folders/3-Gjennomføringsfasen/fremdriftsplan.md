@@ -3,7 +3,7 @@
 Oversikt over hvordan vi går fram, steg for steg, så alle kan følge med selv om de ikke var
 på møtet. Oppdater statusen når et steg er ferdig.
 
-**Sist oppdatert:** 2026-11-20
+**Sist oppdatert:** 2026-11-29
 
 ## Slik holder du deg oppdatert
 
@@ -14,6 +14,14 @@ på møtet. Oppdater statusen når et steg er ferdig.
 4. Se promptene fra siste økt i [`ai-log/prompter/`](../../ai-log/prompter/).
 
 ## Hvor er vi nå?
+
+**29. november: kartet på små telefoner er rettet (løsning 1), og SM-1 holder på den publiserte siden.**
+
+- Gruppa godkjente løsning 1 fra [endringsforslaget](../../project-workspace/planning-artifacts/sprint-change-proposal-2026-11-20-kart-sma-telefoner.md).
+  På mobil kommer kartet før «Best akkurat nå», og synlig kart på 375 × 667 går fra 59 til 291 px
+  ([målinger](../4-Avslutningsfasen/målinger/README.md#måling-2011-kartet-på-små-telefoner-løsning-1)). PR #127 er
+  godkjent av Joseph og merget 29.11, etter kodefrysen 28.11, med Aksels godkjenning.
+- Rettingen av SM-1 (PR #124) ble merget 20.11, etter review fra Joseph.
 
 **20. november: SM-1 holder etter en retting av kartet. SM-12 holder ikke og føres trolig som avvik.**
 
