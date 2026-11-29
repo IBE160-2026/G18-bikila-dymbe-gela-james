@@ -24,7 +24,8 @@ på møtet. Oppdater statusen når et steg er ferdig.
 - Rettingen av SM-1 (PR #124) ble merget 20.11, etter review fra Joseph. På den publiserte siden 29.11 er 98,3 % av
   endringene under 500 ms (krav 95 %), og alle ti øktene holder. SM-12 er fortsatt rundt 5,8 s mot kravet på 3 s
   ([målinger](../4-Avslutningsfasen/målinger/README.md#måling-2911-den-publiserte-siden-etter-124-og-127)).
-- Sluttrapporten skrives av de andre i gruppa.
+- Gruppa godkjente på møtet 23.11 avviket for SM-12 og PRD-beslutningene fra 14.11
+  ([referat](møtereferater/2026-11-23-møtereferat.md)). Joseph, Kelly og Sena skriver sluttrapporten.
 
 **20. november: SM-1 holder etter en retting av kartet. SM-12 holder ikke og føres trolig som avvik.**
 

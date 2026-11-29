@@ -27,3 +27,11 @@ sjekkene var grønne.
 
 Sluttrapporten er ikke rørt.
 **Hva vi gjorde med det:** brukt.
+
+### 3
+> alt er godkjent muntlig av gruppemedlemmene
+
+**Svar (kort):** Sak 1, 3, 6 og 7 er ført inn i referatet fra 23.11. Endringsforslaget fra 14.11 og utkastet til avvik
+for SM-12 er merket som godkjent. Oppmøtet, klokkeslettet, kapittelfordelingen og hvem som tar telefonmålingen, er
+ikke ført inn, fordi de ikke ble oppgitt.
+**Hva vi gjorde med det:** brukt.
