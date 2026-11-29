@@ -124,7 +124,7 @@ action_items:
     action: "A6 Avstem akseptkriteriet i Story 2.1 (lenke ved score-visning) i epic-teksten
       via bmad-correct-course"
     owner: "Aksel"
-    status: open
+    status: done
     ref: "project-workspace/implementation-artifacts/epic-2-retro-2026-10-09.md"
   - id: "epic-2-retro-item-7-a7-samle-formel-delte-klasser-for-kort-o"
     epic: 2
@@ -145,7 +145,7 @@ action_items:
     action: "A9 Prosess: UI-stories med interaksjon/a11y kjøres i dispatch med tre
       gjennomgangslag; regneeksempler skal kunne regnes etter for hånd"
     owner: "Aksel"
-    status: open
+    status: done
     ref: "project-workspace/implementation-artifacts/epic-2-retro-2026-10-09.md"
   - id: "epic-2-retro-item-10-a10-be-faglærer-slå-på-github-actions-ti"
     epic: 2

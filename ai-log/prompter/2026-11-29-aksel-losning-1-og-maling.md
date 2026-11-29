@@ -50,3 +50,12 @@ Forbeholdene står ved tallet: sekundene er telt i hodet, og telefonen er en top
 tall som ikke ble målt, kan ikke føres inn.
 **Hva vi gjorde med det:** Aksel svarte «telte 3sek». Tallet er rettet til rundt 3 s, og i `målinger/README.md` står det
 at det først var oppgitt som 4 s. Rundt 3 s er ikke under 3 s, så avviket står uendret.
+
+### 6
+> ja staert med punkt 1
+
+**Svar (kort):**
+- Aksels `issues.md` er ryddet fra 37 til 15 åpne punkter.
+- A6 er avstemt med en merknad i Story 2.1, og A9 er satt til `done`.
+- Josephs `issues.md` er ikke rørt.
+**Hva vi gjorde med det:** brukt.

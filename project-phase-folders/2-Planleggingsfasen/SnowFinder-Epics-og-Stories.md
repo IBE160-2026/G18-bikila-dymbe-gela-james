@@ -604,6 +604,9 @@ formelen og én illustrasjon per delpoeng (A/B/C)
 formelendringer (starter med Marys B-nevner-endring 6→16, se briefens memlogg)
 **And** siden er lenket fra hver SnowScore-visning i løsningen (kart-tooltip, listerad,
 stedsside)
+*(Avstemt 2026-11-29, tiltak A6 fra retrospektiven etter Epic 2: lenken står ved score-visningen, ikke i
+kart-tooltipen eller listeraden. Tooltipen er bare hover-tekst, og listeraden er allerede en lenke. I dag står den i
+toppnavigasjonen, i «Best akkurat nå» og på stedssiden, se Story 2.1b.)*
 **And** en automatisert tilgjengelighetstest (axe/Playwright) i CI rapporterer null kritiske
 WCAG 2.1 AA-brudd på denne siden (NFR-7)
 
