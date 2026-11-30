@@ -68,12 +68,22 @@ CI. Avvik nevnes her.]*
 Planen står i [EXPERIENCE.md](../2-Planleggingsfasen/SnowFinder-EXPERIENCE.md#brukertestplan-steg-8c-2026-10-28),
 og materiellet og rådataene i [`3-Gjennomføringsfasen/brukertest/`](../3-Gjennomføringsfasen/brukertest/).
 
-| Mål | Krav | Resultat |
-|---|---|---|
-| SM-2 Nytte | Minst 4 av 5 finner et sted på under 2 min uten hjelp | |
-| SM-3 Forklarbarhet (Må ha) | Minst 4 av 5 (minimal test: minst 2 av 3) | |
-| SM-4 Dataforståelse | Minst 4 av 5 skiller prognose fra faktiske forhold og oppdager utdaterte data | |
-| SM-16 Brukbarhet | SUS minst 68, og minst 80 % av oppgavene fullført uten hjelp | |
+| Mål | Krav | Brukertesten (n = 6, 17.–19.11) | Teknisk verifisering (ikke brukertest) |
+|---|---|---|---|
+| SM-2 Nytte | Minst 4 av 5 finner et sted på under 2 min uten hjelp | **Ikke dokumentert**: utfall og tid ble ikke registrert | O1 gir Trysil i Chromium og WebKit (E2E i CI og kontrollen 30.11) |
+| SM-3 Forklarbarhet (Må ha) | Minst 4 av 5 (minimal test: minst 2 av 3) | **Ikke dokumentert**: forklaringene ble ikke registrert | Forklaringssiden, delpoengene og lenken fra stedssiden er testet (`forklaring.spec.ts`, `sted.spec.ts`) |
+| SM-4 Dataforståelse | Minst 4 av 5 skiller prognose fra faktiske forhold og oppdager utdaterte data | **Ikke dokumentert**: utfallet ble ikke registrert | «Prognose» og «Utdatert» vises for Kirkenes (`sted.spec.ts`, `gamle-data.spec.ts`, kontrollen 30.11) |
+| SM-16 Brukbarhet | SUS minst 68, og minst 80 % av oppgavene fullført uten hjelp | **SUS 88,75: nådd.** Andelen fullført uten hjelp er ikke dokumentert | Ikke relevant |
+
+Detaljene står i [`resultater.md`](../3-Gjennomføringsfasen/brukertest/resultater.md): brukertestresultatene
+i del 1 og den tekniske verifiseringen for seg. Den tekniske verifiseringen viser at oppgavene kan løses i
+appen, ikke at brukerne løste dem, og teller ikke som resultat for målene.
+
+**Metodisk begrensning:** observasjonsskjemaene ble ikke fylt ut under testen, og ingen notater er tatt
+vare på. Derfor mangler utfall og tid for O1–O5, enhet, tidspunkt og Safari-sjekken for alle seks
+deltakerne, og SM-2, SM-3 (Må ha) og SM-4 kan ikke dokumenteres. Ingen verdier er anslått i ettertid.
+Forbedringspunktet er å skrive ned observasjonene mens testen pågår, og å kontrollere skjemaet før
+deltakeren går (se [`resultater.md`](../3-Gjennomføringsfasen/brukertest/resultater.md#metodisk-begrensning)).
 
 *[Fylles inn fra `resultater.md`: antall deltakere, de viktigste funnene, hva som ble rettet før
 kodefrysen 21.11, og hva som er videre arbeid.]*

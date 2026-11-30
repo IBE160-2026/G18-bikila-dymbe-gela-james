@@ -101,7 +101,7 @@
 - [ ] 2026-11-18 [overvaakingsagent](977-2026-11-18-22-58-52-overvaakingsagent.md) — Sluttrapporten: avsnitt om grensen for KI-autonomi i driften (nivå 1–3) og at forbudet hviler på instruksen (overtatt av Joseph, Kelly og Sena 2026-11-29)
 - [x] 2026-11-18 [gjennomgang-og-utsatt-kodefrys](978-2026-11-18-19-23-11-gjennomgang-og-utsatt-kodefrys.md) — Ta opp på gruppemøtet at #113 og #114 ble merget uten godkjenning fra et annet medlem (løst 2026-11-21)
 - [x] 2026-11-18 [gjennomgang-og-utsatt-kodefrys](978-2026-11-18-19-23-11-gjennomgang-og-utsatt-kodefrys.md) — PR #116 (forklaringslenken på mobil) trenger godkjenning før merge (løst 2026-11-19)
-- [ ] 2026-11-19 [brukertest-resultater](976-2026-11-19-22-31-25-brukertest-resultater.md) — Før inn O1–O5, tid, enhet og Safari-sjekken fra observasjonsskjemaene i resultater.md, og vurder SM-2, SM-3 og SM-4
+- [x] 2026-11-19 [brukertest-resultater](976-2026-11-19-22-31-25-brukertest-resultater.md) — Før inn O1–O5, tid, enhet og Safari-sjekken fra observasjonsskjemaene i resultater.md, og vurder SM-2, SM-3 og SM-4 (løst 2026-11-30: observasjonene ble ikke registrert; ført inn som metodisk begrensning og teknisk verifisering)
 - [ ] 2026-11-19 [brukertest-resultater](976-2026-11-19-22-31-25-brukertest-resultater.md) — Sjekk om D6 testet før eller etter at «Tilbake» ble flyttet øverst (#113)
 - [x] 2026-11-19 [brukertest-resultater](976-2026-11-19-22-31-25-brukertest-resultater.md) — Kartet er nesten ikke synlig over Filter-arket på små telefoner (ca. 60 px på 375 × 667); krever correct-course (løst 2026-11-29)
 - [x] 2026-11-19 [overvaaking-oppsett](975-2026-11-19-23-40-00-overvaaking-oppsett.md) — Etter merge: ny prompt i rutinen trig_01KqK786NUhCuEwP1JzeDDQJ, slå den på, kjør de fire prøvene og legg lenken til issuet i fremdriftsplan.md (løst 2026-11-20)
@@ -113,3 +113,5 @@
 - [x] 2026-11-29 [ytelse-mobil](974-2026-11-20-11-30-00-ytelse-mobil.md) — Referatet fra 23.11: fyll inn sak 1, 3, 6, 7, oppmøte og klokkeslett (løst 2026-11-29)
 - [ ] 2026-11-29 [ytelse-mobil](974-2026-11-20-11-30-00-ytelse-mobil.md) — Sluttrapporten (gruppa): SM-1/SM-12 fra 29.11 i §3.2, avviket for SM-12, og tabbe-rekkefølgen på mobil som bevisst avvik (Joseph)
 - [ ] 2026-11-29 [ytelse-mobil](974-2026-11-20-11-30-00-ytelse-mobil.md) — Avklar hvem av Joseph, Kelly og Sena som skriver hvilke kapitler i sluttrapporten
+- [ ] 2026-11-30 [brukertest-dokumentasjon](972-2026-11-30-20-41-46-brukertest-dokumentasjon.md) — SM-3 (Må ha) er ikke dokumentert med brukere; sluttrapporten må omtale det i refleksjonen
+- [ ] 2026-11-30 [brukertest-dokumentasjon](972-2026-11-30-20-41-46-brukertest-dokumentasjon.md) — Ekte Safari på iPhone og Mac er ikke sjekket av en person, bare WebKit

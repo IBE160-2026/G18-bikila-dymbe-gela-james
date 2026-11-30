@@ -4,16 +4,23 @@
 [brukertestplanen i EXPERIENCE.md](../../2-Planleggingsfasen/SnowFinder-EXPERIENCE.md#brukertestplan-steg-8c-2026-10-28)
 og PRD §9.3.*
 
-> **Status 2026-11-19:** spørreskjemaet (SUS og fritekst) er ført inn for alle seks deltakerne.
-> Oppgavene O1–O5, tiden på O1, enhet og Safari-sjekken står i observasjonsskjemaene og er ikke ført
-> inn ennå. Feltene som mangler, er merket «–».
+> **Status 2026-11-30:** spørreskjemaet (SUS og fritekst) er ført inn for alle seks deltakerne.
+> Observasjonene fra oppgavene O1–O5 ble ikke skrevet ned under testen. Utfall, tid, enhet, dato og
+> Safari-sjekken finnes derfor ikke for noen deltaker, og SM-2, SM-3 og SM-4 kan ikke dokumenteres med
+> brukertesten (se [Metodisk begrensning](#metodisk-begrensning)). Det appen selv gjør i oppgavene, er
+> kontrollert teknisk i en egen del, [Teknisk verifisering](#teknisk-verifisering-ikke-brukertest),
+> som ikke er brukertestresultater.
 
-**Gjennomført:** 6 deltakere (D1–D6), 17.–19.11 etter tidsplanen. Datoen per deltaker føres inn fra
-observasjonsskjemaene. Det var minst fem deltakere, så den minimale testen for SM-3 trengtes ikke.
+**Gjennomført:** 6 deltakere (D1–D6), 17.–19.11 etter tidsplanen. Datoen per deltaker ble ikke
+registrert. Det var minst fem deltakere, så den minimale testen for SM-3 trengtes ikke.
 
 **Testledere:** Joseph og Aksel, etter rollene i [README](README.md#roller)
 
-## Deltakerne
+## Del 1: Brukertestresultater
+
+Alt i denne delen kommer fra de seks deltakerne.
+
+### Deltakerne
 
 | Bakgrunn | Svar |
 |---|---|
@@ -23,20 +30,21 @@ observasjonsskjemaene. Det var minst fem deltakere, så den minimale testen for 
 To av seks går aldri på ski. Det trekker ned svaret på «vil bruke ofte» (S1), men ikke resten av
 SUS-skjemaet.
 
-## Oppgavene
+### Oppgavene
 
-Utfall: **U** = uten hjelp, **H** = med hjelp, **G** = ga opp.
+Alle seks deltakerne fikk oppgavene O1–O5 etter [testmanuset](testmanus.md), men utfall og tid ble
+ikke notert. Kolonnene står derfor som «ikke registrert», og ingen verdier er anslått i ettertid.
 
 | Deltaker | Enhet | O1 tid | O1 | O2 | O3 | O4 | O5 | SUS |
 |---|---|---|---|---|---|---|---|---|
-| D1 | – | – | – | – | – | – | – | 87,5 |
-| D2 | – | – | – | – | – | – | – | 87,5 |
-| D3 | – | – | – | – | – | – | – | 87,5 |
-| D4 | – | – | – | – | – | – | – | 92,5 |
-| D5 | – | – | – | – | – | – | – | 85,0 |
-| D6 | – | – | – | – | – | – | – | 92,5 |
+| D1 | ikke registrert | ikke registrert | ikke registrert | ikke registrert | ikke registrert | ikke registrert | ikke registrert | 87,5 |
+| D2 | ikke registrert | ikke registrert | ikke registrert | ikke registrert | ikke registrert | ikke registrert | ikke registrert | 87,5 |
+| D3 | ikke registrert | ikke registrert | ikke registrert | ikke registrert | ikke registrert | ikke registrert | ikke registrert | 87,5 |
+| D4 | ikke registrert | ikke registrert | ikke registrert | ikke registrert | ikke registrert | ikke registrert | ikke registrert | 92,5 |
+| D5 | ikke registrert | ikke registrert | ikke registrert | ikke registrert | ikke registrert | ikke registrert | ikke registrert | 85,0 |
+| D6 | ikke registrert | ikke registrert | ikke registrert | ikke registrert | ikke registrert | ikke registrert | ikke registrert | 92,5 |
 
-## SUS per påstand
+### SUS per påstand
 
 Snitt for de seks deltakerne, på skalaen 1–5. For oddetallene er høyt bra, for partallene er lavt bra.
 
@@ -55,22 +63,27 @@ Snitt for de seks deltakerne, på skalaen 1–5. For oddetallene er høyt bra, f
 
 Svakest er S1 (bruke ofte). Ellers er S6 den eneste med et klart negativt svar: D6 ga 4.
 
-## Mot målene
+### Mot målene
 
 | Mål | Krav | Resultat | Nådd? |
 |---|---|---|---|
-| SM-2, oppgave 1 | Minst 4 av 5 på under 2 minutter uten hjelp | – | – |
-| Oppgave 2 | Minst 4 av 5 uten hjelp | – | – |
-| SM-3, oppgave 3 (Må ha) | Minst 4 av 5 (minimal test: minst 2 av 3) | – | – |
-| Oppgave 4 | Minst 4 av 5 uten hjelp | – | – |
-| SM-4, oppgave 5 | Minst 4 av 5 uten å bli fortalt det | – | – |
-| SUS | Snitt minst 68 | 88,75 (85,0–92,5, n = 6) | Ja |
-| Alle oppgaver | Minst 80 % fullført uten hjelp | – | – |
-| Safari | Sliderne virker som i CI | – | – |
+| SM-2, oppgave 1 | Minst 4 av 5 på under 2 minutter uten hjelp | Ikke registrert | Ikke dokumentert |
+| Oppgave 2 | Minst 4 av 5 uten hjelp | Ikke registrert | Ikke dokumentert |
+| SM-3, oppgave 3 (Må ha) | Minst 4 av 5 (minimal test: minst 2 av 3) | Ikke registrert | Ikke dokumentert |
+| Oppgave 4 | Minst 4 av 5 uten hjelp | Ikke registrert | Ikke dokumentert |
+| SM-4, oppgave 5 | Minst 4 av 5 uten å bli fortalt det | Ikke registrert | Ikke dokumentert |
+| SUS (SM-16) | Snitt minst 68 | 88,75 (85,0–92,5, n = 6) | Ja |
+| Alle oppgaver (SM-16) | Minst 80 % fullført uten hjelp | Ikke registrert | Ikke dokumentert |
+| Safari | Sliderne virker som i CI | Ikke registrert | Ikke dokumentert |
 
-## Funn
+SUS-svarene gir indirekte støtte: alle seks ga 5 på «lett å bruke» (S3) og «trygg» (S9), og 1 på
+«trengte hjelp fra en teknisk person» (S4). Det erstatter ikke målingen av SM-2, SM-3 og SM-4, som
+krever observert utfall per oppgave.
 
-Fra fritekstsvarene i spørreskjemaet. Funn fra observasjonsskjemaene legges til når oppgavene er ført inn.
+### Funn
+
+Fra fritekstsvarene i spørreskjemaet. Det finnes ingen funn fra observasjonene, fordi de ikke ble
+skrevet ned.
 
 Prioritet: **kritisk** (hindrer en oppgave, rettes før kodefrys 28.11 som `fix`-PR), **viktig**
 (gjør oppgaven tung, rettes hvis det er tid), **senere** (skrives inn i sluttrapporten som videre
@@ -78,7 +91,7 @@ arbeid).
 
 | # | Funn | Oppgave | Hvor mange av deltakerne | Prioritet | Oppfølging (PR eller «videre arbeid») |
 |---|---|---|---|---|---|
-| 1 | Tilbakepilen på stedssiden er vanskelig å se | – | 1 av 6 (D6) | viktig | «Tilbake» ble flyttet øverst på stedssiden i PR #113, merget 18.11 kl. 21:08:24 UTC (22:08 norsk tid). Sjekk «Dato og tid» i D6s observasjonsskjema mot dette tidspunktet for å se om D6 testet før eller etter |
+| 1 | Tilbakepilen på stedssiden er vanskelig å se | – | 1 av 6 (D6) | viktig | «Tilbake» ble flyttet øverst på stedssiden i PR #113, merget 18.11 kl. 21:08:24 UTC (22:08 norsk tid). Tidspunktet for D6s test ble ikke registrert, så det kan ikke avgjøres om D6 testet før eller etter |
 | 2 | Ønsker værmelding for de neste dagene på stedssiden | – | 2 av 6 (D1, D2) | senere | Videre arbeid. Prognosen i v1 går 24–48 timer fram |
 | 3 | Et sted kan få SnowScore 0 selv om det ligger snø fra en uke siden | – | 1 av 6 (D2) | senere | SnowScore måler nysnø, ikke snødybde. Forklares i sluttrapporten, og snødybde blir videre arbeid |
 | 4 | «Litt mange filter» | – | 1 av 6 (D2) | senere | Videre arbeid. Hurtigvalgene finnes allerede |
@@ -86,17 +99,84 @@ arbeid).
 
 Ingen av deltakerne oppga noe som var vanskelig utenom funn 1. Fem av seks skrev «ingenting».
 
-## Sitater
+### Sitater
 
 - «Hvis jeg kunne se værmeldingen for de neste tre dagene når jeg trykker på et sted, for eksempel Trysil.» (D1)
 - «Huske på at det kan ligge snø og ha gode snøforhold selv om det ikke har kommet nysnø.» (D2)
 - «Tilbakepilen er ikke lett synlig» (D6)
 - «Jeg står ikke på ski, men hadde brukt den hvis jeg gjorde det.» (D5)
 
+## Metodisk begrensning
+
+Observasjonsskjemaet ([`observasjonsskjema.md`](observasjonsskjema.md)) skulle fylles ut av
+notattakeren under hver test, men det ble ikke gjort, og ingen notater er tatt vare på. Det som
+mangler, er for alle seks deltakerne:
+
+- utfall (uten hjelp, med hjelp, ga opp) og tid for O1–O5, og forklaringen i O3;
+- enhet og nettleser, dato og tid, og hvem som var testleder og notattaker;
+- Safari-sjekken.
+
+Følgene:
+
+- SM-2, SM-3 og SM-4 og andelen oppgaver fullført uten hjelp (SM-16) kan ikke dokumenteres med
+  brukertesten. SM-3 er Må ha.
+- Funn 1 kan ikke knyttes til en versjon av appen, fordi tidspunktet for D6 mangler.
+- Ekte Safari på iPhone og Mac er ikke sjekket av en person. Det nærmeste er WebKit i CI og i den
+  tekniske verifiseringen under.
+
+Det som er sikkert: seks personer gjennomførte testen, og spørreskjemaet deres er ført inn uendret
+(SUS 88,75). Ingen observasjonsdata er rekonstruert eller anslått i ettertid.
+
+**Forbedringspunkt:** observasjonene må skrives ned i det øyeblikket de skjer, og sjekkes før
+deltakeren går. Konkret: én notattaker per test med et utskrevet skjema eller én fil per deltaker,
+en kontroll etter hver test av at alle fem oppgavene har utfall og tid, og en lagringsfrist samme
+dag (for eksempel en PR med de anonyme resultatene). Hvis en ny test kjøres, gjelder dette.
+
+## Teknisk verifisering (ikke brukertest)
+
+Denne delen viser at appen gir svarene i fasiten for hver oppgave. Den sier ingenting om hvorvidt
+folk finner dem, og den teller ikke som resultat for SM-2, SM-3, SM-4 eller SM-16.
+
+### Automatiske tester i CI
+
+E2E-testene kjører på hver PR og hver push til `main`. Siste kjøring på `main` (a0c2ed4, 29.11,
+[kjøring 46316478735](https://github.com/IBE160-2026/G18-bikila-dymbe-gela-james/actions/runs/46316478735))
+var grønn i begge jobbene, `e2e` (Chromium) og `nettlesere` (Firefox og WebKit).
+
+| Oppgave | Hva fasiten krever | Tester som dekker det |
+|---|---|---|
+| O1 Finn et sted (SM-2) | Nysnø minst 10 cm og vind høyst 10 m/s gir Trysil, som åpnes | `filter.spec.ts` (filteret på kart og liste, «Bruk forslaget» gir Trysil), `sok.spec.ts` (søk åpner stedet), og filterregelen mot fasittabellen `tests/golden/filter.json` i `shared/filter.test.ts` |
+| O2 Beste skivindu (Hafjell) | Kortet «Beste skivindu» på stedssiden | `sted.spec.ts`: «Hafjell shows the best ski window …» (fredag 13–17), også på 375 px |
+| O3 Forklar poengsummen (SM-3) | Gaustatoppen 58 · Godt med delpoeng A, B og C, og forklaringssiden | `sted.spec.ts` (delpoengene), `forklaring.spec.ts` (siden, lenken fra stedssiden og kalkulatoren) |
+| O4 Del søket | Adressen bærer filteret og gjenoppretter det | `filter.spec.ts`: «a shared list link opens the list with the same filter …» og flere |
+| O5 Prognose og dataalder (SM-4) | «Prognose», dataalderen og «Utdatert» for Kirkenes | `sted.spec.ts`: «Kirkenes is marked «Utdatert» …», `gamle-data.spec.ts`, `tom.spec.ts` |
+| Safari-sjekken | Sliderne starter på «Alle», og høyre er strengere | `slidere.spec.ts`, i Chromium, Firefox og WebKit |
+
+### Egen kontroll av O1–O5, 30.11
+
+Skriptet [`teknisk-kontroll.cjs`](teknisk-kontroll.cjs) gjør oppgavene slik fasiten beskriver dem, på
+demobygget, i tre profiler: Chromium på 1280 px, WebKit desktop («Desktop Safari») og WebKit på
+iPhone 13 (375 px, med Filter-arket). WebKit er motoren i Safari, men ikke selve Safari.
+
+| Kontroll | Chromium 1280 | WebKit desktop | WebKit iPhone 13 | Hva som ble sjekket |
+|---|---|---|---|---|
+| O1 | OK | OK | OK | Nysnø «minst 10 cm» og vind «høyst 10 m/s» gir ett treff, Trysil, og det åpnes |
+| O2 | OK | OK | OK | Hafjell viser «Beste skivindu»: fredag 13–17 |
+| O3 | OK | OK | OK | Gaustatoppen viser 58 · Godt med A, B og C, og lenken åpner «Slik beregner vi SnowScore» |
+| O4 | OK | OK | OK | Adressen `/?visning=liste&nysno=10&vind=10` gir Trysil i en ny fane |
+| O5 | OK | OK | OK | Kirkenes viser «Prognose fra MET …» og «Utdatert · data fra 7. oktober 2026 kl. 18:30», også i lista |
+| Safari-sjekken | OK | OK | OK | Alle fem sliderne starter på «Alle», pil høyre gir «høyst 24 m/s», og et klikk til høyre på vind-sporet gir et strengere krav |
+
+Kontrollen sjekker ikke «Pil høyre på Mac» i ekte Safari, og heller ikke dra med fingeren på en ekte
+iPhone.
+
 ## Konklusjon
 
-*Foreløpig, bare fra spørreskjemaet.* SUS-målet er godt nådd: snittet er 88,75, og laveste deltaker
-har 85,0. Alle seks synes SnowFinder er lett å bruke og føler seg trygge på den. Det svakeste er om de
-vil bruke den ofte, og fritekstsvarene peker på hvorfor: de vil ha en prognose for flere dager og et
-mål på snøen som ligger, ikke bare nysnøen. Begge er videre arbeid. SM-2, SM-3 og SM-4 vurderes når
-oppgavene fra observasjonsskjemaene er ført inn.
+**Brukertesten:** SUS-målet er godt nådd: snittet er 88,75, og laveste deltaker har 85,0. Alle seks
+synes SnowFinder er lett å bruke og føler seg trygge på den. Det svakeste er om de vil bruke den ofte,
+og fritekstsvarene peker på hvorfor: de vil ha en prognose for flere dager og et mål på snøen som
+ligger, ikke bare nysnøen. Begge er videre arbeid. SM-2, SM-3 og SM-4 er ikke dokumentert, fordi
+observasjonene ikke ble skrevet ned.
+
+**Teknisk verifisering:** appen gir svarene i fasiten for alle fem oppgavene og sliderne i Chromium og
+WebKit, både i CI og i kontrollen 30.11. Det viser at oppgavene kan løses, ikke at brukerne løste dem.
