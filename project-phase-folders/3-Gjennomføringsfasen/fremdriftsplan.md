@@ -3,7 +3,7 @@
 Oversikt over hvordan vi går fram, steg for steg, så alle kan følge med selv om de ikke var
 på møtet. Oppdater statusen når et steg er ferdig.
 
-**Sist oppdatert:** 2026-11-20
+**Sist oppdatert:** 2026-11-30
 
 ## Slik holder du deg oppdatert
 
@@ -14,6 +14,28 @@ på møtet. Oppdater statusen når et steg er ferdig.
 4. Se promptene fra siste økt i [`ai-log/prompter/`](../../ai-log/prompter/).
 
 ## Hvor er vi nå?
+
+**30. november: brukertesten er dokumentert så langt det finnes data, med observasjonene som en metodisk begrensning.**
+
+- Observasjonene fra oppgavene O1–O5 ble ikke skrevet ned under testen 17.–19.11. SM-2, SM-3 (Må ha) og
+  SM-4 kan derfor ikke dokumenteres med brukertesten. SUS-målet er nådd (88,75).
+- Appen er kontrollert teknisk mot fasiten for O1–O5 og Safari-sjekken i Chromium og WebKit. Det står
+  for seg i [`brukertest/resultater.md`](brukertest/resultater.md#teknisk-verifisering-ikke-brukertest)
+  og i kravmatrisen i §4 i [sluttrapporten](../4-Avslutningsfasen/SnowFinder-Sluttrapport.md), og
+  teller ikke som brukertestresultat.
+- Igjen: generalprøven 1.12, og sluttrapporten fra Joseph, Kelly og Sena til levering og demo 2.12.
+
+**29. november: kartet på små telefoner er rettet (løsning 1), og SM-1 holder på den publiserte siden.**
+
+- Gruppa godkjente løsning 1 fra [endringsforslaget](../../project-workspace/planning-artifacts/sprint-change-proposal-2026-11-20-kart-sma-telefoner.md).
+  På mobil kommer kartet før «Best akkurat nå», og synlig kart på 375 × 667 går fra 59 til 291 px
+  ([målinger](../4-Avslutningsfasen/målinger/README.md#måling-2011-kartet-på-små-telefoner-løsning-1)). PR #127 er
+  godkjent av Joseph og merget 29.11, etter kodefrysen 28.11, med Aksels godkjenning.
+- Rettingen av SM-1 (PR #124) ble merget 20.11, etter review fra Joseph. På den publiserte siden 29.11 er 98,3 % av
+  endringene under 500 ms (krav 95 %), og alle ti øktene holder. SM-12 er fortsatt rundt 5,8 s mot kravet på 3 s, og rundt 3 s på en iPhone 17 Pro over 5G (28.11)
+  ([målinger](../4-Avslutningsfasen/målinger/README.md#måling-2911-den-publiserte-siden-etter-124-og-127)).
+- Gruppa godkjente på møtet 23.11 avviket for SM-12 og PRD-beslutningene fra 14.11
+  ([referat](møtereferater/2026-11-23-møtereferat.md)). Joseph, Kelly og Sena skriver sluttrapporten.
 
 **20. november: SM-1 holder etter en retting av kartet. SM-12 holder ikke og føres trolig som avvik.**
 
@@ -28,7 +50,8 @@ på møtet. Oppdater statusen når et steg er ferdig.
 **19. november: brukertesten er gjennomført med seks deltakere, og SUS-snittet er 88,75 (målet er minst 68).**
 
 - Svarene fra spørreskjemaet (SUS og fritekst) står i [`brukertest/resultater.md`](brukertest/resultater.md).
-  Oppgavene O1–O5 (SM-2, SM-3 og SM-4) føres inn fra observasjonsskjemaene i en egen PR.
+  Oppgavene O1–O5 (SM-2, SM-3 og SM-4) ble ikke registrert under testen. Det er ført inn som en metodisk
+  begrensning 30.11, sammen med en teknisk verifisering av oppgavene som holdes adskilt fra brukertesten.
 - Ingen funn hindrer en oppgave. Det eneste som var vanskelig, var tilbakepilen (1 av 6), og «Tilbake» ble
   flyttet øverst i PR #113. Ønsket om værmelding for flere dager (2 av 6) og snødybde blir videre arbeid.
 - PR #113 (rettinger), #114 (Story 1.12) og #116 (forklaringslenken på mobil) er merget og publisert.

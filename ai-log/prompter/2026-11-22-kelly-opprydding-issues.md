@@ -7,6 +7,11 @@ Verktøy: Claude Code (Opus 5.5), uten BMad-agent.
 1. jeg ønsker bare at kellygela1 skal være logget inn
 2. hvor er vi nå
 3. vil du gå igjennom issues.md og merke det som er løst/udatert
+4. ja, merge når sjekkene er grønne
+5. stopp
+6. git pull
+7. bytt til main og oppdater den
+8. sjekk #131 mot main og løs konflikten
 
 ## Resultat
 
@@ -16,4 +21,5 @@ Verktøy: Claude Code (Opus 5.5), uten BMad-agent.
   - Aksel: 48 → 37 åpne. 11 lukket som løst eller utgått, 4 fikk en merknad om delvis løst.
   - Joseph: 19 → 12 åpne. 7 lukket, 2 fikk merknad.
   - missbikila: 7 → 1 åpent. 6 lukket.
-- Ingen linjer slettet. Punkter som ikke kunne bekreftes fra repoet eller GitHub, står åpne.
+- Ingen linjer slettet.
+- 2026-12-01: `main` flettet inn. Aksel (#136) og Sena (#132) hadde selv ryddet i sine lister, så versjonene deres på `main` ble beholdt. PR-en endrer nå bare Josephs liste (19 → 12 åpne). Punkter som ikke kunne bekreftes fra repoet eller GitHub, står åpne.

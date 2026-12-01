@@ -1,11 +1,12 @@
 # Endringsforslag 2026-11-14: PRD-en etter faglærers tilbakemelding
 
-**Status:** godkjent av Aksel 2026-11-14
+**Status:** godkjent av Aksel 2026-11-14 og bekreftet av gruppa på møtet 2026-11-23
 **Modus:** samlet
 **Omfang:** lite (direkte justering av PRD-en, ingen ny story og ingen kodeendring)
 
 Beslutning 1–6 under ble tatt av Aksel 2026-11-14 på grunn av tidsfristen (levering
-2026-11-25). Gruppa har ikke behandlet dem i et møte og kan ta dem opp igjen ved behov. En endring
+2026-11-25). Gruppa bekreftet alle seks på møtet 2026-11-23
+([referat](../../project-phase-folders/3-Gjennomføringsfasen/møtereferater/2026-11-23-møtereferat.md)) og kan ta dem opp igjen ved behov. En endring
 går da via `bmad-correct-course`.
 
 ## 1. Problemet
