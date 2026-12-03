@@ -5,11 +5,13 @@ for hvem, og innenfor hvilke rammer.
 
 ## Innhold
 
-- **`SnowFinder-Produktbrief.md`** — Produktbrief for SnowFinder: problem, målgrupper, løsning
+- **[`SnowFinder-Produktbrief.md`](SnowFinder-Produktbrief.md)** — Produktbrief for SnowFinder: problem, målgrupper, løsning
   (kart, stedssider, filter og SnowScore-forklaring; snøvarsel er «Ikke i v1»), scope for v1, datakilder,
   arkitektur, risiko og suksesskriterier.
-- Gruppekontrakt / roller og ansvar (legges til)
-- Prosjektmandat / avtale med emneansvarlig, ev. karaktersette kriterier (legges til)
+- **[`tilbakemelding-product-brief.md`](tilbakemelding-product-brief.md)** — faglærers tilbakemelding på
+  produktbriefen, med rådet om å holde v1 enkel.
+
+Gruppekontrakt og prosjektmandat var planlagt her, men finnes ikke i repoet (per 2026-12-03).
 
 ## Neste steg
 
