@@ -1,40 +1,93 @@
-﻿# G18 — Agentic Programming (Kveldstid over teams)
+# SnowFinder
 
-Gruppeprosjekt i **IBE160 Programmering med KI** ved Høgskolen i Molde, høsten 2026 (15 studiepoeng).
+**Finn stedene i Norge med best prognostiserte snøforhold, rangert med SnowScore fra 0 til 100.**
 
-Repoet inneholder gruppens applikasjon, **SnowFinder**, og dokumentasjon av utvikling, testing og
-kvalitetssikring med KI. SnowFinder er en webapp som rangerer rundt 300 steder i Norge etter
-prognostiserte snøforhold med en poengsum fra 0 til 100, SnowScore, regnet ut fra værprognosen fra
-Meteorologisk institutt.
+[![CI](https://github.com/IBE160-2026/G18-bikila-dymbe-gela-james/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/IBE160-2026/G18-bikila-dymbe-gela-james/actions/workflows/ci.yml)
+[![E2E](https://github.com/IBE160-2026/G18-bikila-dymbe-gela-james/actions/workflows/e2e.yml/badge.svg?branch=main)](https://github.com/IBE160-2026/G18-bikila-dymbe-gela-james/actions/workflows/e2e.yml)
 
-## Medlemmer
+SnowFinder er en nettapp som rangerer rundt 300 steder i Norge (skisteder, fjelltopper og byer) etter
+prognostiserte snøforhold det neste døgnet. Hvert sted får en SnowScore fra 0 til 100, regnet ut fra
+værprognosen time for time fra Meteorologisk institutt (MET). Et dataprogram henter og kontrollerer prognosene
+omtrent én gang i timen og publiserer dem som én datafil, som nettsiden leser.
 
-- Sena G Bikila
-- Aksel Dymbe
-- Kelly B Gela
-- Joseph James
+Den som vil finne snø, må i dag sjekke flere tjenester og selv vurdere om nedbøren kommer som snø, om det
+blåser for mye og når det klarner opp. SnowFinder samler dette i et kart og en liste. Der kan brukeren
+filtrere på egne krav, som nysnø, vind, temperatur, skydekke i dagslys, avstand og stedstype, og se hvilke
+steder som oppfyller alle kravene samtidig. Stedssiden viser hva poengsummen bygger på, og foreslår et skivindu.
+SnowFinder viser prognoser og modellerte verdier. Den sier ingenting om løypestatus, åpne heiser eller
+skredfare.
 
-## Kom i gang
+Prosjektet er gruppeprosjektet til G18 i **IBE160 Programmering med KI** ved Høgskolen i Molde, høsten 2026.
+Det er utviklet med KI-agenter etter BMad-metoden, og promptene er logget i [`ai-log/`](ai-log/).
 
-Krever Node 24, eller Node 26 eller nyere (Node 25 støttes ikke).
+**▶ Prøv løsningen: <https://snowfinder-seven.vercel.app>**
 
-**Nettsiden:** <https://snowfinder-seven.vercel.app>
+**Snarveier:** [Produktbrief](project-phase-folders/1-Oppstartsfasen/SnowFinder-Produktbrief.md) ·
+[Krav (PRD)](project-phase-folders/2-Planleggingsfasen/SnowFinder-PRD.md) · [Arkitektur](project-phase-folders/2-Planleggingsfasen/SnowFinder-Arkitektur.md) ·
+[Brukertest](project-phase-folders/3-Gjennomføringsfasen/brukertest/resultater.md) · [Målinger](project-phase-folders/4-Avslutningsfasen/målinger/README.md) ·
+[Sluttrapport](project-phase-folders/4-Avslutningsfasen/SnowFinder-Sluttrapport.md) · [All dokumentasjon](project-phase-folders/README.md)
 
-**For sensor:** `npm ci && npm run dev:demo` virker alltid, uten nett og nøkler, og viser det samme hver
-gang. `npm ci && npm run dev` viser ekte værdata og krever nett.
+## Leserveiledning
 
-```sh
-npm ci              # installer avhengighetene fra package-lock.json
-npm run dev         # start appen med ekte værdata (krever nett, ingen nøkler)
-npm run dev:demo    # start appen med det faste demodatasettet (uten nett og nøkler)
-npm run lint        # kjør ESLint
-npm run typecheck   # sjekk typene
-npm test            # kjør enhetstestene
-npm run build       # bygg produksjonsversjonen
-npm run preview     # vis produksjonsbygget lokalt
-```
+**For faglærer og sensor**
 
-### Kartet
+| Spørsmål | Dokument |
+|---|---|
+| Hvilket problem løses, og for hvem? | [Produktbrief](project-phase-folders/1-Oppstartsfasen/SnowFinder-Produktbrief.md) og [faglærers tilbakemelding](project-phase-folders/1-Oppstartsfasen/tilbakemelding-product-brief.md) |
+| Hva er kravene og suksessmålene? | [PRD](project-phase-folders/2-Planleggingsfasen/SnowFinder-PRD.md), særlig [§4 Funksjoner](project-phase-folders/2-Planleggingsfasen/SnowFinder-PRD.md#4-funksjoner) og [§9 Suksessmål](project-phase-folders/2-Planleggingsfasen/SnowFinder-PRD.md#9-suksessmål) |
+| Hvilke tekniske valg er tatt? | [Arkitektur](project-phase-folders/2-Planleggingsfasen/SnowFinder-Arkitektur.md) (AD-1–AD-12) |
+| Hvordan ble arbeidet planlagt og styrt? | [Epics og stories](project-phase-folders/2-Planleggingsfasen/SnowFinder-Epics-og-Stories.md), [sprintplan](project-phase-folders/2-Planleggingsfasen/sprintplan.md), [milepæler](project-phase-folders/2-Planleggingsfasen/milepæler.md) og [fremdriftsplan](project-phase-folders/3-Gjennomføringsfasen/fremdriftsplan.md) |
+| Hvordan er løsningen testet? | [Testing](#testing), [brukertesten](project-phase-folders/3-Gjennomføringsfasen/brukertest/resultater.md) og [målingene av ytelse](project-phase-folders/4-Avslutningsfasen/målinger/README.md) |
+| Hva ble resultatet? | [Sluttrapport](project-phase-folders/4-Avslutningsfasen/SnowFinder-Sluttrapport.md) (under arbeid, se [status](#status-og-kjente-begrensninger)) |
+| Hvordan ble KI brukt? | [KI-loggen](ai-log/logg.md), [promptene](ai-log/prompter/) og [reglene for agentene](AGENTS.md) |
+
+**For studenter og utviklere**
+
+- Kom i gang: [lokalt oppsett](#kom-i-gang-lokalt). `npm ci && npm run dev:demo` virker uten nett og nøkler.
+- Oversikt over koden: [mappestrukturen](#mappestruktur) og [arkitekturen](project-phase-folders/2-Planleggingsfasen/SnowFinder-Arkitektur.md).
+- SnowScore-formelen: [`shared/snowscore.ts`](shared/snowscore.ts), med fasittabellen [`tests/golden/snowscore.json`](tests/golden/snowscore.json).
+- Datafila og kildesvarene: [`shared/contracts/data-dictionary.md`](shared/contracts/data-dictionary.md).
+- Drift, publisering og testoppsett: [Utvikling i detalj](#utvikling-i-detalj).
+
+## Innhold
+
+- [Funksjoner](#funksjoner)
+- [SnowScore](#snowscore)
+- [Teknologi og datakilder](#teknologi-og-datakilder)
+- [Kom i gang lokalt](#kom-i-gang-lokalt)
+- [Testing](#testing)
+- [Mappestruktur](#mappestruktur)
+- [Dokumentasjon](#dokumentasjon)
+- [Status og kjente begrensninger](#status-og-kjente-begrensninger)
+- [Gruppe og emne](#gruppe-og-emne)
+- [Utvikling i detalj](#utvikling-i-detalj)
+
+## Funksjoner
+
+<img src="project-phase-folders/4-Avslutningsfasen/målinger/kart-375-etter.png" alt="SnowFinder på en mobilskjerm: søkefeltet, fargeforklaringen og Norgeskartet med ett punkt per sted, fargelagt etter SnowScore, og knappen Filter med 300 treff nederst" width="300" align="right">
+
+Dette er implementert i appen:
+
+- **Norgeskart** med ett punkt per sted, fargelagt etter SnowScore i fire nivåer, og en fargeforklaring over kartet.
+- **Listevisning** med de samme stedene, som virker med tastatur og skjermleser. Den kan sorteres etter score, avstand eller navn.
+- **Søk etter sted** med forslag mens du skriver. Søket skiller ikke mellom store og små bokstaver, og «tromso» finner Tromsø.
+- **Filter** med seks krav: nysnø, vind, temperatur, skydekke i dagslys, avstand fra egen posisjon og stedstype.
+  I tillegg kommer hurtigvalgene «Pudderdag» og «Sol etter snøfall». Ved null treff foreslår appen hvilket krav som bør lempes.
+- **Delbar adresse:** filteret, visningen og sorteringen ligger i nettadressen.
+- **«Best akkurat nå»:** de tre stedene med høyest SnowScore blant treffene.
+- **Stedsside** med SnowScore og delpoengene, værdataene bak dem, nysnø siste døgn fra NVE og kortet «Beste skivindu».
+- **Forklaringssiden «Slik beregner vi SnowScore»** med formelen, et regneeksempel, datakildene og en kalkulator.
+- **Varsel om gamle data:** data som er eldre enn 3 timer, merkes «Utdatert», og steder med data eldre enn 12 timer vises ikke.
+- **Demomodus** med et fast datasett for kjøring uten nett.
+
+Skjermbildet er tatt på 375 × 667 px med data fra 20.11.2026, under
+[målingen av kartet på små telefoner](project-phase-folders/4-Avslutningsfasen/målinger/README.md#måling-2011-kartet-på-små-telefoner-løsning-1).
+Kartbildet er grått fordi kartflisene ikke ble lastet lokalt. På den publiserte siden vises de.
+
+<br clear="right">
+
+<details>
+<summary><strong>Funksjonene i detalj</strong> (filter, søk, adresse, stedsside og datas alder)</summary>
 
 Forsiden er et Norgeskart med én sirkel per sted, fargelagt etter SnowScore: grå «Lite» (0–19),
 lyseblå «Middels» (20–44), blå «Godt» (45–69) og mørkeblå «Svært godt» (70–100). Et sted med
@@ -126,7 +179,24 @@ Er alle stedene for gamle, for eksempel fordi timesjobben har stoppet, viser for
 data». Kjør da `npm run data` for å hente direkte fra MET og NVE, eller `npm run dev:demo` for
 demodataene (se [Demomodus](#demomodus)).
 
-### Slik beregner vi SnowScore
+</details>
+
+## SnowScore
+
+SnowScore (0–100) beskriver **snøpotensialet** på et sted det neste døgnet. Den bygger på METs timesverdier
+for nedbør og temperatur og er summen av tre delpoeng:
+
+| Delpoeng | Maks | Hva det måler |
+|---|---|---|
+| A Nysnøpotensial | 60 | Hvor mye av nedbøren som kommer som snø. Fullt ved 20 mm vann, omtrent 20 cm snø |
+| B Kuldebonus | 25 | Hvor kaldt det er i snitt, fullt ved −14 °C. Teller bare når det kommer nedbør |
+| C Snøandel | 15 | Hvor stor andel av nedbøren som er snø. Teller bare når det kommer nedbør |
+
+All nedbør ved 0 °C eller kaldere regnes som snø, ingen ved +2 °C eller varmere, og andelen faller lineært
+mellom. Omregningen 1 mm vann ≈ 1 cm snø er en forenkling. Mangler mer enn 10 % av timene, vises
+«ufullstendige data» i stedet for en poengsum. Formelen finnes bare ett sted i koden,
+[`shared/snowscore.ts`](shared/snowscore.ts), og er utledet med et regneeksempel i
+[produktbriefen](project-phase-folders/1-Oppstartsfasen/SnowFinder-Produktbrief.md#snowscore).
 
 Forklaringssiden (`/slik-beregner-vi-snowscore`) nås fra toppnavigasjonen og fra en lenke ved hver
 SnowScore. Den viser hva tallet måler og ikke måler, formelen steg for steg med én graf per delpoeng,
@@ -134,7 +204,66 @@ et regneeksempel fra rådata til poengsum, datakilder og lisenser, kvaliteten p�
 endringsloggen for formelen. Kalkulatoren «Prøv selv» er en læringshjelp: tallene i kartet regnes
 alltid automatisk fra prognosen.
 
-### Røyktest i nettleser (E2E)
+## Teknologi og datakilder
+
+| Del | Teknologi |
+|---|---|
+| Nettapp | React, TypeScript og Vite. Kartet bruker Leaflet |
+| Dataprogram | Node-skript (`scripts/pipeline/`), som kontrollerer svarene med zod og publiserer én JSON-fil. Det finnes ingen database |
+| Testing | Vitest (enhets-, egenskaps- og kontraktstester) og Playwright med axe (E2E og tilgjengelighet) |
+| Drift | GitHub Actions henter data omtrent hver time. Vercel publiserer nettsiden fra `main` |
+
+| Datakilde | Brukes til | Lisens |
+|---|---|---|
+| [MET Norway, Locationforecast](https://api.met.no/) | Værprognosen time for time: nedbør, temperatur, vind og skydekke | CC BY 4.0 |
+| [NVE seNorge](https://www.senorge.no/) | Nysnø siste døgn (modellerte verdier, ikke målt snø) | NLOD |
+| [Kartverket](https://www.kartverket.no/) | Bakgrunnskartet og navn og høyde på fjelltopper og tettsteder | CC BY 4.0 |
+| [OpenStreetMap](https://www.openstreetmap.org/) | Skianlegg og langrennsarenaer i stedskatalogen | ODbL |
+
+Ingen av kildene krever nøkkel. MET krever bare en User-Agent som identifiserer appen, og den er satt i koden.
+
+## Kom i gang lokalt
+
+Du trenger Node 24, eller Node 26 eller nyere. Node 25 støttes ikke av Vitest.
+
+```sh
+git clone https://github.com/IBE160-2026/G18-bikila-dymbe-gela-james.git
+cd G18-bikila-dymbe-gela-james
+npm ci              # installer avhengighetene fra package-lock.json
+npm run dev:demo    # start appen med det faste demodatasettet (uten nett og nøkler)
+```
+
+`npm run dev:demo` virker alltid og viser det samme hver gang. `npm run dev` viser ekte værdata og krever nett.
+
+**Miljøvariabler:** Ingen. Appen og dataprogrammet bruker ingen nøkler eller `.env`-fil.
+
+| Kommando | Hva den gjør |
+|---|---|
+| `npm run dev` | Start appen med ekte værdata (henter siste datafil først, krever nett) |
+| `npm run dev:demo` | Start appen med demodata (uten nett) |
+| `npm run build` | Bygg produksjonsversjonen (henter siste datafil først) |
+| `npm run build:demo` | Bygg produksjonsversjonen med demodata |
+| `npm run preview` | Vis produksjonsbygget lokalt |
+| `npm run lint` | Kjør ESLint |
+| `npm run typecheck` | Sjekk typene |
+| `npm test` | Kjør enhetstestene (Vitest) |
+| `npm run test:e2e` | Kjør E2E-testene i Chromium (Playwright) |
+| `npm run test:e2e:nettlesere` | Kjør slidertestene i Firefox og WebKit |
+| `npm run data` | Hent MET- og NVE-data selv og regn ut SnowScore (krever nett) |
+| `npm run data:hent` | Hent siste publiserte datafil fra grenen `data` |
+
+## Testing
+
+| Nivå | Hva som testes | Hvor |
+|---|---|---|
+| Enhetstester | SnowScore med egenskapstester og fasittabell, filteret, søket, skivinduet og stegene i dataprogrammet | `*.test.ts` ved siden av koden, [`tests/golden/`](tests/golden/) |
+| Kontraktstester | Dataprogrammet mot lagrede svar fra MET og NVE | [`tests/contract/`](tests/contract/) |
+| E2E og tilgjengelighet | Kjerneflyten i nettleseren og en axe-sjekk av WCAG-brudd | [`tests/e2e/`](tests/e2e/) |
+| Brukertest | Seks deltakere, SUS-spørreskjema og oppgaver | [`brukertest/resultater.md`](project-phase-folders/3-Gjennomføringsfasen/brukertest/resultater.md) |
+| Ytelse | SM-1 (filteret) og SM-12 (kartet), målt for hånd | [`målinger/README.md`](project-phase-folders/4-Avslutningsfasen/målinger/README.md) |
+
+CI (`ci.yml`) kjører lint, typesjekk, enhetstester og `build:demo` på hver pull request og ved push til `main`.
+E2E kjøres i `e2e.yml`. Merkene øverst viser siste resultat på `main`.
 
 Playwright-testene i `tests/e2e/` bygger appen to ganger: i demomodus for de fleste testene, og i normal
 modus for `tests/e2e/normalmodus.spec.ts`, som viser at normal modus aldri leser `demo.json`. Portene 4173 og
@@ -161,6 +290,70 @@ På pull requests og ved push til `main` kjøres begge av `.github/workflows/e2e
 siden av hverandre: `e2e` (Chromium) og `nettlesere` (Firefox og WebKit). Fontene der
 er bredere enn på Windows, så sjekk at E2E er grønn på GitHub, ikke bare lokalt. `npm test` kjører bare
 enhetstestene og trenger verken nettleser eller nett.
+
+## Mappestruktur
+
+| Mappe | Innhold |
+|---|---|
+| [`src/`](src/) | Nettappen: Utforsk (kart og liste), stedssiden og forklaringssiden |
+| [`shared/`](shared/) | Kode som appen og dataprogrammet deler: SnowScore, filteret, søket, skivinduet og datakontraktene |
+| [`scripts/`](scripts/) | Dataprogrammet (`pipeline/`) og skriptet som bygger stedskatalogen (`build-catalog/`) |
+| [`tests/`](tests/) | Fasittabeller, kontraktstester med lagrede kildesvar, og E2E-tester |
+| [`data/`](data/) | Stedskatalogen `catalog.json` med de rundt 300 stedene |
+| [`public/`](public/) | Statiske filer, blant dem demodataene `data/demo.json` |
+| [`drift/`](drift/) | Instruksen til overvåkingsagenten |
+| [`project-phase-folders/`](project-phase-folders/) | **Gruppens dokumentasjon**, ordnet etter de fire fasene: oppstart, planlegging, gjennomføring og avslutning |
+| [`project-workspace/`](project-workspace/) | BMad-verktøyets arbeidsmappe: story-specs med kodegjennomganger, endringsforslag og story-status |
+| [`ai-log/`](ai-log/) | Logg over KI-bruken og promptene, ordrett |
+| `.github/workflows/` | CI, E2E og timesjobben for data |
+| `_bmad/`, `.claude/`, `.agents/`, `.github/agents/` | BMad-verktøyet, installert for hvert KI-verktøy. Det er ikke appens kode og redigeres ikke for hånd |
+| `.logs/` | Sesjonslogger fra KI-øktene, én mappe per gruppemedlem |
+
+## Dokumentasjon
+
+[`project-phase-folders/README.md`](project-phase-folders/README.md) er inngangen til all dokumentasjon. Den viser hvilke
+dokumenter som gjelder, med en kort forklaring av hvert. Planleggingsdokumentene finnes også som utkast i
+`project-workspace/`, men det er kopiene i `project-phase-folders/` som gjelder.
+[`AGENTS.md`](AGENTS.md) inneholder reglene KI-agentene følger i repoet.
+
+## Status og kjente begrensninger
+
+Kodefrysen var 28. november 2026, og levering og demo var 2. desember 2026
+([milepæler](project-phase-folders/2-Planleggingsfasen/milepæler.md)). Status og tidslinje står i [fremdriftsplanen](project-phase-folders/3-Gjennomføringsfasen/fremdriftsplan.md).
+
+**Dokumenterte resultater**
+
+- **Brukertest:** Seks deltakere testet 17.–19. november. SUS-snittet ble 88,75, og målet var minst 68.
+  Hvordan det gikk med oppgavene O1–O5, ble ikke skrevet ned under testen. SM-2, SM-3 og SM-4 er derfor ikke
+  dokumentert med brukere ([metodisk begrensning](project-phase-folders/3-Gjennomføringsfasen/brukertest/resultater.md#metodisk-begrensning)).
+- **SM-1 (filteret under 500 ms):** På den publiserte siden 29.11 var 98,3 % av endringene under 500 ms, og
+  kravet er 95 % ([måling](project-phase-folders/4-Avslutningsfasen/målinger/README.md#måling-2911-den-publiserte-siden-etter-124-og-127)).
+- **SM-12 (kartet interaktivt på 3 s):** Kravet holder ikke. Kartet tok rundt 5,8 s på mobilprofilen og rundt 3 s
+  på en ekte telefon over 5G. Gruppa godkjente avviket på møtet 23.11
+  ([måling](project-phase-folders/4-Avslutningsfasen/målinger/README.md#måling-2811-sm-12-på-en-ekte-telefon),
+  [referat](project-phase-folders/3-Gjennomføringsfasen/møtereferater/2026-11-23-møtereferat.md)).
+
+**Kjente begrensninger**
+
+- SnowScore bygger på prognoser og en forenklet omregning (1 mm vann ≈ 1 cm snø). Nysnø siste døgn fra NVE er
+  modellerte estimater, ikke målt snø.
+- I mørketiden finnes ingen dagslystimer. Nordlige steder har da ingen verdi for skydekke i dagslys.
+- Ekte Safari på iPhone og Mac er ikke sjekket av en person. Slidertestene kjører i WebKit i CI.
+- Sluttrapporten er under arbeid. Per 3. desember er den et skjelett med noen ferdige deler, og den skal være
+  ferdig etter leveringen ([sluttrapport](project-phase-folders/4-Avslutningsfasen/SnowFinder-Sluttrapport.md)).
+- Brukerkontoer, snøvarsel, tilbakemeldingsskjema, PWA og database er bevisst utelatt fra v1 etter faglærers råd.
+  Kravene står i PRD-en, merket «Ikke i v1».
+
+## Gruppe og emne
+
+Gruppe G18 i IBE160 Programmering med KI, Høgskolen i Molde, høsten 2026 (15 studiepoeng):
+
+- Sena G. Bikila
+- Aksel Dymbe
+- Kelly B. Gela
+- Joseph James
+
+## Utvikling i detalj
 
 ### Demomodus
 
@@ -279,22 +472,3 @@ GitHub Actions kjører de samme sjekkene (`ci.yml`) på hver PR. Hooken gir deg 
 - den tester ikke den flettede tilstanden i pull requesten.
 
 Bare i et nødstilfelle med feilende sjekker kan den hoppes over med `git push --no-verify`. Skriv i så fall i pull requesten hvorfor. Bruk det aldri for å pushe til `main`.
-
-## Dokumentasjon
-
-Prosjektdokumentasjonen ligger i [`project-phase-folders/`](project-phase-folders/), organisert
-etter oppstarts-, planleggings-, gjennomførings- og avslutningsfasen. `project-workspace/` er
-BMAD-verktøyets arbeidsmappe, ikke gruppens leveranse — se
-[`project-phase-folders/README.md`](project-phase-folders/README.md) for hva som ligger hvor.
-[`AGENTS.md`](AGENTS.md) inneholder reglene KI-agentene følger i repoet.
-
-`_bmad/`, `.claude/`, `.agents/` og `.github/agents/` er BMad-verktøyet, installert for hvert av
-KI-verktøyene vi bruker. De utgjør det meste av filene i repoet, men er ikke appens kode og
-redigeres ikke for hånd. Appen ligger i `src/`, `shared/`, `scripts/`, `tests/`, `data/` og `public/`.
-
-## Følg fremdriften
-
-- [`fremdriftsplan.md`](project-phase-folders/3-Gjennomføringsfasen/fremdriftsplan.md) viser hvor
-  vi er, hva som kommer, og hvilken BMad-agent vi bruker i hvert steg.
-- [`ai-log/prompter/`](ai-log/prompter/) inneholder promptene vi har brukt, ordrett, én fil per
-  økt.
