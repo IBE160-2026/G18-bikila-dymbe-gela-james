@@ -57,8 +57,8 @@ Gruppeprosjekt **G18** i **IBE160 Programmering med KI** ved Høgskolen i Molde,
 
 <table>
 <tr>
-<td width="62%"><img src="project-phase-folders/assets/snowfinder-stedsside.png" alt="Stedssiden for Jiehkkevárri med SnowScore 90, delpoengene A, B og C, beste skivindu og grunnlaget" /></td>
-<td width="38%"><img src="project-phase-folders/assets/snowfinder-mobil.png" alt="Forsiden på mobil: søk, fargeforklaring og kart, med Filter-arket nederst" /></td>
+<td><img width="640" src="project-phase-folders/assets/snowfinder-stedsside.png" alt="Stedssiden for Jiehkkevárri med SnowScore 90, delpoengene A, B og C, beste skivindu og grunnlaget" /></td>
+<td><img width="185" src="project-phase-folders/assets/snowfinder-mobil.png" alt="Forsiden på mobil: søk, fargeforklaring og kart, med Filter-arket nederst" /></td>
 </tr>
 <tr>
 <td align="center"><em>Stedssiden</em></td>
@@ -121,7 +121,7 @@ flowchart LR
 ```text
 .
 ├── src/                     Nettappen (React): sider, komponenter, hooks og stiler
-├── shared/                  Felles for app og dataprogram: SnowScore, filter, søk, skivindu, datakontrakter
+├── shared/                  Felles for app og dataprogram: SnowScore, filter, søk, kontrakter
 ├── scripts/
 │   ├── pipeline/            Dataprogrammet (npm run data): henter MET og NVE og publiserer latest.json
 │   └── build-catalog/       Bygger stedskatalogen fra OpenStreetMap og Kartverket
@@ -135,11 +135,11 @@ flowchart LR
 ├── drift/                   Instruksen for overvåkingsagenten
 ├── project-phase-folders/   Gruppens dokumentasjon, fase for fase (start her)
 │   ├── 1-Oppstartsfasen/      Produktbrief og faglærers tilbakemelding
-│   ├── 2-Planleggingsfasen/   PRD, arkitektur, DESIGN og EXPERIENCE, epics og stories, sprintplan, milepæler
+│   ├── 2-Planleggingsfasen/   PRD, arkitektur, UX, epics og stories, sprintplan, milepæler
 │   ├── 3-Gjennomføringsfasen/ Fremdriftsplan, møtereferater, aktivitetsdiagram og brukertest
 │   ├── 4-Avslutningsfasen/    Sluttrapport og ytelsesmålinger
 │   └── assets/                Skjermbilder
-├── project-workspace/       Arbeidsmappen til BMad: story-specs, gjennomganger, endringsforslag, sprintstatus
+├── project-workspace/       BMad: story-specs, gjennomganger, endringsforslag, status
 ├── ai-log/                  KI-logg og promptene ordrett, én fil per økt
 ├── .logs/                   Sesjonslogger og åpne punkter per gruppemedlem
 └── AGENTS.md                Reglene KI-agentene følger i repoet
