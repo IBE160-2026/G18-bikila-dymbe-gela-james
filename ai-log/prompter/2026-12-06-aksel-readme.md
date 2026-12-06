@@ -17,3 +17,11 @@
 
 ### 1
 > Kan du få github oversikten og inntroen til å se skikkelig profisjonell ut slik at det blir lett for sensor å finne mappestruktur osv. Kan introen på snowfinder i github gjøres enda bedre og tydliger ei git
+
+### 2
+> hva tenker du om Readme teksten? er den profisjonell og god?
+
+### 3
+> ja 1,3, 4
+
+Claude foreslo fire forbedringer. Aksel valgte nr. 1, en resultattabell øverst; nr. 3, å fjerne «Data»-merket som kan bli rødt ved én feilet timeskjøring; og nr. 4, å skrive to setninger enklere. Nr. 2, roller per gruppemedlem, venter på at Aksel oppgir rollene.
