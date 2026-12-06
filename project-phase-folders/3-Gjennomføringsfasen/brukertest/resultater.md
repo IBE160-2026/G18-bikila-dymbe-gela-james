@@ -198,8 +198,11 @@ Funn:
 
 - **Kreditteringen av kartet er skjult på mobil.** «Leaflet | © Kartverket» står nederst til høyre i
   kartet, og på forsiden ligger den under Filter-arket (Chromium og WebKit). Kartverket krever at
-  kreditteringen vises. Rettingen er en liten endring i CSS, men kodefrysen gjelder, så den står i
-  [`deferred-work.md`](../../../project-workspace/implementation-artifacts/deferred-work.md) som videre arbeid.
+  kreditteringen vises. Først utsatt i
+  [`deferred-work.md`](../../../project-workspace/implementation-artifacts/deferred-work.md) på grunn av kodefrysen.
+  **Rettet 2026-12-06** etter leveringen, etter ønske fra Aksel: under 768 px står kreditteringen nå øverst til høyre
+  i kartet ([spec](../../../project-workspace/implementation-artifacts/spec-fix-kart-kreditering.md)), og
+  `kart.spec.ts` sjekker at den er synlig over arket.
 - Markørene tegnes før kartbildene fra Kartverket er lastet, så kartet kan være grått i noen sekunder
   på en treg forbindelse. Etter 8 s var alle seks kartbildene lastet (HTTP 200). Det er ikke en feil.
 - «Pudderdag» og «Sol etter snøfall» ga ingen treff 6.12 fordi det var lite nysnø. Nulltreff-meldingen

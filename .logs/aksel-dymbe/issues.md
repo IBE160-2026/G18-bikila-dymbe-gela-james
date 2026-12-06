@@ -115,6 +115,7 @@
 - [ ] 2026-11-29 [ytelse-mobil](974-2026-11-20-11-30-00-ytelse-mobil.md) — Avklar hvem av Joseph, Kelly og Sena som skriver hvilke kapitler i sluttrapporten
 - [ ] 2026-11-30 [brukertest-dokumentasjon](972-2026-11-30-20-41-46-brukertest-dokumentasjon.md) — SM-3 (Må ha) er ikke dokumentert med brukere; sluttrapporten må omtale det i refleksjonen
 - [ ] 2026-11-30 [brukertest-dokumentasjon](972-2026-11-30-20-41-46-brukertest-dokumentasjon.md) — Ekte Safari på iPhone og Mac er ikke sjekket av en person, bare WebKit (delvis 2026-12-06: den publiserte siden testet i WebKit på iPhone og skrivebord; en ekte enhet er fortsatt ikke brukt)
-- [ ] 2026-12-06 [safari-test](971-2026-12-06-22-08-10-safari-test.md) — Kreditteringen «Leaflet | © Kartverket» ligger under Filter-arket på mobil (videre arbeid, deferred-work.md)
+- [x] 2026-12-06 [safari-test](971-2026-12-06-22-08-10-safari-test.md) — Kreditteringen «Leaflet | © Kartverket» ligger under Filter-arket på mobil (videre arbeid, deferred-work.md) (løst 2026-12-06: fix/kart-kreditering)
 - [ ] 2026-12-06 [readme](970-2026-12-06-22-40-42-readme.md) — Roller per gruppemedlem i README venter på at Aksel oppgir dem
 - [ ] 2026-12-06 [readme](970-2026-12-06-22-40-42-readme.md) — About-beskrivelse og emner på GitHub krever administrator (faglærer)
+- [ ] 2026-12-06 [kart-kreditering](969-2026-12-06-23-36-45-kart-kreditering.md) — PR-en for kreditteringen trenger godkjenning fra et annet gruppemedlem før merge

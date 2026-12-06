@@ -206,3 +206,4 @@
 - source_spec: `project-workspace/implementation-artifacts/spec-fix-kart-sma-telefoner.md`
   summary: Vis kreditteringen «Leaflet | © Kartverket» over Filter-arket på mobil (for eksempel flytt `.leaflet-control-attribution` opp med høyden til det lukkede arket, eller legg den øverst i kartet), og legg til en E2E-sjekk på 375 × 667 for at den er synlig.
   evidence: Test av den publiserte siden 2026-12-06 med Playwright CLI i Chromium og WebKit (iPhone 15): kreditteringen står nederst til høyre i kartet og ligger under det lukkede Filter-arket. Kartverket krever kreditering. Utsatt fordi kodefrysen 28.11 gjelder (se `brukertest/resultater.md`).
+  resolved: 2026-12-06 i `spec-fix-kart-kreditering.md`. Under 768 px står kreditteringen øverst til høyre i kartet (CSS i `src/App.css`), og `kart.spec.ts` sjekker at den er synlig over arket på 375 × 667 og 390 × 844, og at den står nederst til høyre fra 1280 px.
