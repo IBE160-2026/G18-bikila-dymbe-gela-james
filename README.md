@@ -11,7 +11,6 @@ fra 0 til 100, **SnowScore**, regnet ut fra Meteorologisk institutt og NVE og op
 
 [![CI](https://github.com/IBE160-2026/G18-bikila-dymbe-gela-james/actions/workflows/ci.yml/badge.svg)](https://github.com/IBE160-2026/G18-bikila-dymbe-gela-james/actions/workflows/ci.yml)
 [![E2E](https://github.com/IBE160-2026/G18-bikila-dymbe-gela-james/actions/workflows/e2e.yml/badge.svg)](https://github.com/IBE160-2026/G18-bikila-dymbe-gela-james/actions/workflows/e2e.yml)
-[![Data](https://github.com/IBE160-2026/G18-bikila-dymbe-gela-james/actions/workflows/data.yml/badge.svg)](https://github.com/IBE160-2026/G18-bikila-dymbe-gela-james/actions/workflows/data.yml)
 
 **[Åpne SnowFinder](https://snowfinder-seven.vercel.app)** ·
 [Sluttrapport](project-phase-folders/4-Avslutningsfasen/SnowFinder-Sluttrapport.md) ·
@@ -39,6 +38,20 @@ Gruppeprosjekt **G18** i **IBE160 Programmering med KI** ved Høgskolen i Molde,
 | KI-bruk: logg og prompter ordrett | [`ai-log/logg.md`](ai-log/logg.md) og [`ai-log/prompter/`](ai-log/prompter/) |
 | Kodegjennomganger og utsatte funn | story-specene i [`implementation-artifacts/`](project-workspace/implementation-artifacts/) og [`deferred-work.md`](project-workspace/implementation-artifacts/deferred-work.md) |
 | Reglene KI-agentene fulgte | [`AGENTS.md`](AGENTS.md) |
+
+## Resultater
+
+Målt mot suksessmålene i [PRD §9](project-phase-folders/2-Planleggingsfasen/SnowFinder-PRD.md). Metode og
+rådata står i [sluttrapporten](project-phase-folders/4-Avslutningsfasen/SnowFinder-Sluttrapport.md) og i
+[målingene](project-phase-folders/4-Avslutningsfasen/målinger/README.md).
+
+| Mål | Krav | Resultat | Status |
+|---|---|---|---|
+| Brukbarhet, SUS (SM-16) | Snitt minst 68 | **88,75** (85,0–92,5, seks deltakere) | ✅ Nådd |
+| Filteret svarer raskt (SM-1) | 95 % av endringene under 500 ms på mobil | **98,3 %** av 1140 endringer på den publiserte siden (29.11) | ✅ Nådd |
+| Kartet lastes på mobil (SM-12) | Interaktivt innen 3 s over 4G | **5,8 s** på mobilprofilen (4G, CPU 4×), rundt 3 s på en iPhone 17 Pro over 5G | ⚠️ Avvik, godkjent av gruppa |
+| Kjerneflyt, tilgjengelighet og korrekthet (SM-6, SM-7, SM-9) | Testet automatisk | E2E med axe, egenskapstester og fasittabeller er grønne i CI | ✅ Nådd |
+| Brukertestoppgavene (SM-2, SM-3, SM-4) | Minst 4 av 5 deltakere | Ikke registrert under testen. Oppgavene er verifisert teknisk, men det teller ikke som brukerresultat | ❌ Ikke dokumentert |
 
 ## Hva SnowFinder gjør
 
@@ -172,9 +185,8 @@ gruppens dokumentasjon, og de redigeres ikke for hånd. Mer om hva som ligger hv
   samme sjekkene lokalt og avviser push direkte til `main`.
 - **Kodegjennomgang i to lag:** først KI-gjennomgang i hver story, så godkjenning fra et annet
   gruppemedlem i pull requesten.
-- **Brukertest** med seks deltakere: SUS 88,75 (målet var minst 68). Se
-  [resultatene](project-phase-folders/3-Gjennomføringsfasen/brukertest/resultater.md), også det som
-  ikke ble dokumentert.
+- **Brukertest** med seks deltakere: SUS 88,75 (målet var minst 68). Oppgavene ble ikke registrert,
+  så SM-2, SM-3 og SM-4 er ikke dokumentert. Se [resultatene](project-phase-folders/3-Gjennomføringsfasen/brukertest/resultater.md).
 
 ## Arbeidsmåte og KI-bruk
 
@@ -485,7 +497,7 @@ Bare i et nødstilfelle med feilende sjekker kan den hoppes over med `git push -
 
 ## Lisens og datakilder
 
-Studentprosjekt i IBE160. Datakildene, slik de også står på [forklaringssiden](https://snowfinder-seven.vercel.app/slik-beregner-vi-snowscore):
+SnowFinder bruker fire åpne datakilder. De står også på [forklaringssiden](https://snowfinder-seven.vercel.app/slik-beregner-vi-snowscore):
 
 | Kilde | Brukes til | Lisens |
 |---|---|---|
