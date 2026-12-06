@@ -203,3 +203,6 @@
 - source_spec: `project-workspace/implementation-artifacts/spec-ytelse-mobil.md`
   summary: E2E-test for at kartet tegner hvert sted på nytt én gang, med ny stil, når en nyere datafil publiseres mens kartet vises (KartVisning etter tiltak A).
   evidence: Bare den rene `markorEndringer` er testet for nye `Sted`-objekter med samme id. Ingen E2E-test serverer to live-filer til kartet, slik `tom.spec.ts` gjør med `serveLive` og `page.clock` for listevisningen.
+- source_spec: `project-workspace/implementation-artifacts/spec-fix-kart-sma-telefoner.md`
+  summary: Vis kreditteringen «Leaflet | © Kartverket» over Filter-arket på mobil (for eksempel flytt `.leaflet-control-attribution` opp med høyden til det lukkede arket, eller legg den øverst i kartet), og legg til en E2E-sjekk på 375 × 667 for at den er synlig.
+  evidence: Test av den publiserte siden 2026-12-06 med Playwright CLI i Chromium og WebKit (iPhone 15): kreditteringen står nederst til høyre i kartet og ligger under det lukkede Filter-arket. Kartverket krever kreditering. Utsatt fordi kodefrysen 28.11 gjelder (se `brukertest/resultater.md`).
