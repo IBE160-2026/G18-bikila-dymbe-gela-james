@@ -3,16 +3,19 @@
 Formål: dokumentere selve utviklingsarbeidet — hva som ble bygget, testet og endret, sprint
 for sprint.
 
-## Innhold (legges til etter hvert)
+## Innhold
 
 - **[`fremdriftsplan.md`](fremdriftsplan.md)** — hvor vi er nå, [tidslinjen](fremdriftsplan.md#tidslinje)
   fra oppstart til levering, stegene og status for hver story. Oppdateres i samme PR som hver
   ferdige story og etter hvert møte som endrer planen.
 - **[`aktivitetsdiagram.md`](aktivitetsdiagram.md)** — arbeidsflyten fram til levering
-  2026-11-25 (storyene som gjenstår, Story 1.11, steg 8c, brukertest og sluttrapport), og
+  og demo 2026-12-02 (storyene som gjenstod, Story 1.11, steg 8c, brukertest og sluttrapport), og
   [aktivitetslisten](aktivitetsdiagram.md#aktivitetsliste) med alle epics og stories, avhengigheter,
   ansvarlig og frist
 - **[`møtereferater/`](møtereferater/)** — ett referat per gruppemøte
+- **[`brukertest/`](brukertest/)** — brukertesten 17.–19.11: tidsplan og roller, testmanus,
+  observasjonsskjema, spørreskjema og [resultatene](brukertest/resultater.md), med en teknisk
+  verifisering av oppgavene holdt adskilt fra brukertesten
 
 ## Hvor resten ligger
 
@@ -30,7 +33,7 @@ kopieres, så det bare finnes én versjon:
   (maskinlesbar, brukes av BMad).
 - **QA / testresultater** — fasittabeller i [`tests/golden/`](../../tests/golden/), kontraktstester
   mot MET og NVE i [`tests/contract/`](../../tests/contract/), og Playwright med axe i
-  [`tests/e2e/`](../../tests/e2e/). Resultatet av brukertesten kommer hit.
+  [`tests/e2e/`](../../tests/e2e/). Resultatet av brukertesten står i [`brukertest/resultater.md`](brukertest/resultater.md).
 
 ## Forrige / neste steg
 
