@@ -114,4 +114,5 @@
 - [ ] 2026-11-29 [ytelse-mobil](974-2026-11-20-11-30-00-ytelse-mobil.md) — Sluttrapporten (gruppa): SM-1/SM-12 fra 29.11 i §3.2, avviket for SM-12, og tabbe-rekkefølgen på mobil som bevisst avvik (Joseph)
 - [ ] 2026-11-29 [ytelse-mobil](974-2026-11-20-11-30-00-ytelse-mobil.md) — Avklar hvem av Joseph, Kelly og Sena som skriver hvilke kapitler i sluttrapporten
 - [ ] 2026-11-30 [brukertest-dokumentasjon](972-2026-11-30-20-41-46-brukertest-dokumentasjon.md) — SM-3 (Må ha) er ikke dokumentert med brukere; sluttrapporten må omtale det i refleksjonen
-- [ ] 2026-11-30 [brukertest-dokumentasjon](972-2026-11-30-20-41-46-brukertest-dokumentasjon.md) — Ekte Safari på iPhone og Mac er ikke sjekket av en person, bare WebKit
+- [ ] 2026-11-30 [brukertest-dokumentasjon](972-2026-11-30-20-41-46-brukertest-dokumentasjon.md) — Ekte Safari på iPhone og Mac er ikke sjekket av en person, bare WebKit (delvis 2026-12-06: den publiserte siden testet i WebKit på iPhone og skrivebord; en ekte enhet er fortsatt ikke brukt)
+- [ ] 2026-12-06 [safari-test](971-2026-12-06-22-08-10-safari-test.md) — Kreditteringen «Leaflet | © Kartverket» ligger under Filter-arket på mobil (videre arbeid, deferred-work.md)

@@ -4,6 +4,9 @@
 [brukertestplanen i EXPERIENCE.md](../../2-Planleggingsfasen/SnowFinder-EXPERIENCE.md#brukertestplan-steg-8c-2026-10-28)
 og PRD §9.3.*
 
+> **Status 2026-12-06:** den publiserte siden er også testet i Safari-motoren (WebKit) på iPhone og
+> skrivebord, se [Kontroll av den publiserte siden](#kontroll-av-den-publiserte-siden-612).
+>
 > **Status 2026-11-30:** spørreskjemaet (SUS og fritekst) er ført inn for alle seks deltakerne.
 > Observasjonene fra oppgavene O1–O5 ble ikke skrevet ned under testen. Utfall, tid, enhet, dato og
 > Safari-sjekken finnes derfor ikke for noen deltaker, og SM-2, SM-3 og SM-4 kan ikke dokumenteres med
@@ -122,7 +125,7 @@ Følgene:
   brukertesten. SM-3 er Må ha.
 - Funn 1 kan ikke knyttes til en versjon av appen, fordi tidspunktet for D6 mangler.
 - Ekte Safari på iPhone og Mac er ikke sjekket av en person. Det nærmeste er WebKit i CI og i den
-  tekniske verifiseringen under.
+  tekniske verifiseringen under, også mot den publiserte siden 6.12.
 
 Det som er sikkert: seks personer gjennomførte testen, og spørreskjemaet deres er ført inn uendret
 (SUS 88,75). Ingen observasjonsdata er rekonstruert eller anslått i ettertid.
@@ -170,6 +173,38 @@ iPhone 13 (375 px, med Filter-arket). WebKit er motoren i Safari, men ikke selve
 Kontrollen sjekker ikke «Pil høyre på Mac» i ekte Safari, og heller ikke dra med fingeren på en ekte
 iPhone.
 
+### Kontroll av den publiserte siden, 6.12
+
+Etter leveringen ble <https://snowfinder-seven.vercel.app/> testet med Playwright CLI (0.1.25) og ekte
+data, i Chromium (Pixel 10-emulering og 1280 px) og i WebKit 27.2 (iPhone 15-emulering og skrivebord
+1280 px). WebKit er motoren i Safari, men ikke Safari-appen på en ekte enhet. Dataene var oppdatert
+kl. 21:02 og 21:59, og ingen av de 300 stedene var utdaterte.
+
+| Kontroll | Chromium mobil | Chromium 1280 | WebKit iPhone 15 | WebKit 1280 |
+|---|---|---|---|---|
+| Forsiden med 300 markører, uten feil i konsollen | OK | OK | OK (6,0 s) | OK (5,0 s) |
+| Mobil: kartet rett under søket og fargeforklaringen (løsning 1) | OK | – | OK | – |
+| Søk «trys» + Enter åpner Trysil, «Tilbake» øverst | OK | – | OK (71 × 48 px) | OK |
+| Stedssiden: SnowScore med A, B og C, «Beste skivindu» og prognosetiden | OK | – | OK | OK |
+| Safari-sjekken: alle fem sliderne starter på «Alle» | – | – | OK | OK |
+| Safari-sjekken: pil høyre på vind gir «høyst 24 m/s» | – | – | OK | OK |
+| Safari-sjekken: dra vind mot høyre gir et strengere krav («høyst 10 m/s», 179 treff) | – | – | OK | OK |
+| Hurtigvalg uten treff gir forslag, og «Bruk forslaget» gir 75 treff | OK | – | OK | OK |
+| Liste → sted → «Tilbake» beholder filteret og de 75 radene | OK | – | OK | OK |
+| Delt lenke i en ny fane gir de samme treffene | OK | – | OK | OK |
+| Forklaringssiden: sju seksjoner, ingen sidelengs rulling | OK | – | OK | OK |
+
+Funn:
+
+- **Kreditteringen av kartet er skjult på mobil.** «Leaflet | © Kartverket» står nederst til høyre i
+  kartet, og på forsiden ligger den under Filter-arket (Chromium og WebKit). Kartverket krever at
+  kreditteringen vises. Rettingen er en liten endring i CSS, men kodefrysen gjelder, så den står i
+  [`deferred-work.md`](../../../project-workspace/implementation-artifacts/deferred-work.md) som videre arbeid.
+- Markørene tegnes før kartbildene fra Kartverket er lastet, så kartet kan være grått i noen sekunder
+  på en treg forbindelse. Etter 8 s var alle seks kartbildene lastet (HTTP 200). Det er ikke en feil.
+- «Pudderdag» og «Sol etter snøfall» ga ingen treff 6.12 fordi det var lite nysnø. Nulltreff-meldingen
+  foreslo et mildere krav, slik den skal.
+
 ## Konklusjon
 
 **Brukertesten:** SUS-målet er godt nådd: snittet er 88,75, og laveste deltaker har 85,0. Alle seks
@@ -179,4 +214,5 @@ ligger, ikke bare nysnøen. Begge er videre arbeid. SM-2, SM-3 og SM-4 er ikke d
 observasjonene ikke ble skrevet ned.
 
 **Teknisk verifisering:** appen gir svarene i fasiten for alle fem oppgavene og sliderne i Chromium og
-WebKit, både i CI og i kontrollen 30.11. Det viser at oppgavene kan løses, ikke at brukerne løste dem.
+WebKit, både i CI og i kontrollen 30.11. Den publiserte siden besto den samme gjennomgangen i begge
+motorene 6.12, med ett funn: kreditteringen av kartet er skjult under Filter-arket på mobil. Det viser at oppgavene kan løses, ikke at brukerne løste dem.
