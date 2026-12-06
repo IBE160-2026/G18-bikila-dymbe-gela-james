@@ -45,7 +45,7 @@ Målt mot suksessmålene i [PRD §9](project-phase-folders/2-Planleggingsfasen/S
 rådata står i [sluttrapporten](project-phase-folders/4-Avslutningsfasen/SnowFinder-Sluttrapport.md) og i
 [målingene](project-phase-folders/4-Avslutningsfasen/målinger/README.md).
 
-| Mål | Krav | Resultat | |
+| Mål | Krav | Resultat | Status |
 |---|---|---|---|
 | Brukbarhet, SUS (SM-16) | Snitt minst 68 | **88,75** (85,0–92,5, seks deltakere) | ✅ Nådd |
 | Filteret svarer raskt (SM-1) | 95 % av endringene under 500 ms på mobil | **98,3 %** av 1140 endringer på den publiserte siden (29.11) | ✅ Nådd |
