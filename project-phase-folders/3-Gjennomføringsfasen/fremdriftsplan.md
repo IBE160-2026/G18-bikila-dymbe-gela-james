@@ -3,7 +3,7 @@
 Oversikt over hvordan vi går fram, steg for steg, så alle kan følge med selv om de ikke var
 på møtet. Oppdater statusen når et steg er ferdig.
 
-**Sist oppdatert:** 2026-11-30
+**Sist oppdatert:** 2026-12-06
 
 ## Slik holder du deg oppdatert
 
@@ -14,6 +14,12 @@ på møtet. Oppdater statusen når et steg er ferdig.
 4. Se promptene fra siste økt i [`ai-log/prompter/`](../../ai-log/prompter/).
 
 ## Hvor er vi nå?
+
+**6. desember, etter leveringen: kreditteringen av kartet er rettet på mobil.**
+
+- Testen av den publiserte siden 6.12 fant at «Leaflet | © Kartverket» lå under Filter-arket på mobil. Etter
+  ønske fra Aksel er den rettet med CSS ([spec](../../project-workspace/implementation-artifacts/spec-fix-kart-kreditering.md)),
+  med E2E-tester i `kart.spec.ts`. Det er den eneste kodeendringen etter leveringen 2.12.
 
 **30. november: brukertesten er dokumentert så langt det finnes data, med observasjonene som en metodisk begrensning.**
 
