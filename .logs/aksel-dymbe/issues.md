@@ -118,4 +118,5 @@
 - [x] 2026-12-06 [safari-test](971-2026-12-06-22-08-10-safari-test.md) — Kreditteringen «Leaflet | © Kartverket» ligger under Filter-arket på mobil (videre arbeid, deferred-work.md) (løst 2026-12-06: fix/kart-kreditering)
 - [ ] 2026-12-06 [readme](970-2026-12-06-22-40-42-readme.md) — Roller per gruppemedlem i README venter på at Aksel oppgir dem
 - [ ] 2026-12-06 [readme](970-2026-12-06-22-40-42-readme.md) — About-beskrivelse og emner på GitHub krever administrator (faglærer)
-- [ ] 2026-12-06 [kart-kreditering](969-2026-12-06-23-36-45-kart-kreditering.md) — PR #142 for kreditteringen venter på godkjenning fra Joseph før merge
+- [x] 2026-12-06 [kart-kreditering](969-2026-12-06-23-36-45-kart-kreditering.md) — PR #142 for kreditteringen venter på godkjenning fra Joseph før merge (løst 2026-12-13: PR #142 godkjent av Sena og Joseph og merget)
+- [ ] 2026-12-13 [kart-kreditering](969-2026-12-06-23-36-45-kart-kreditering.md) — Kelly må sjekke om GitHub-kontoen er flagget (`@Kellygela1` i README gir 404)
