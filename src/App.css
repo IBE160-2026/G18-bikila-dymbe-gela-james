@@ -789,6 +789,15 @@ select:focus-visible {
     height: 50vh;
     min-height: 240px;
   }
+
+  /* Review 2026-12-06: Leaflet puts the attribution («Leaflet | © Kartverket») in the bottom right corner, which
+     the closed sheet covers. Kartverket's licence (CC BY 4.0) asks for it to be seen, so on a phone the whole
+     bottom right corner, which holds only the attribution, moves to the top right of the map; the zoom buttons
+     are top left. From 768px it stays where Leaflet puts it. */
+  .utforsk-resultat--kart .kart .leaflet-bottom.leaflet-right {
+    top: 0;
+    bottom: auto;
+  }
 }
 
 /* The map/list switch and «Oppdatert» share one row, wrapping on narrow screens. */

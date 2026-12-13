@@ -124,3 +124,48 @@ test('at 375 × 667 the map starts right under the legend, before «Best akkurat
   const [scrollWidth, clientWidth] = await page.locator('html').evaluate((el) => [el.scrollWidth, el.clientWidth])
   expect(scrollWidth).toBeLessThanOrEqual(clientWidth)
 })
+
+// Review 2026-12-06: Leaflet's attribution sits in the bottom right corner of the map, where the closed sheet hid
+// it on a phone. Kartverket's licence (CC BY 4.0) asks for it to be seen, so below 768px it is in the top right.
+for (const { width, height } of [{ width: 375, height: 667 }, { width: 390, height: 844 }]) {
+  test(`at ${width} × ${height} the map attribution is seen above the closed sheet, without scrolling`, async ({ page }) => {
+    await page.setViewportSize({ width, height })
+    await page.goto('/')
+    const attribution = page.locator('.kart .leaflet-control-attribution')
+    await expect(attribution).toBeVisible()
+    await expect(attribution).toContainText('Kartverket')
+    await expect(attribution).toContainText('Leaflet')
+    const box = await attribution.boundingBox()
+    const mapBox = await page.locator('.kart').boundingBox()
+    const sheetBox = await page.locator('.filter').boundingBox()
+    if (!box || !mapBox || !sheetBox) throw new Error('The attribution, the map and the sheet must all be rendered')
+    // Inside the map and the screen, and wholly above the top edge of the closed sheet.
+    expect(box.y).toBeGreaterThanOrEqual(mapBox.y)
+    expect(box.x).toBeGreaterThanOrEqual(mapBox.x)
+    expect(box.x + box.width).toBeLessThanOrEqual(mapBox.x + mapBox.width + 1)
+    expect(box.y + box.height).toBeLessThanOrEqual(sheetBox.y)
+    expect(box.y + box.height).toBeLessThanOrEqual(height)
+    // Nothing paints over it: a trial click checks, without clicking, that the attribution itself gets the pointer
+    // at its centre, and times out if another element (the sheet) is on top.
+    await attribution.click({ trial: true, timeout: 2000 })
+    // The zoom buttons are top left, so the two never overlap.
+    const zoomBox = await page.locator('.kart .leaflet-control-zoom').boundingBox()
+    if (!zoomBox) throw new Error('The zoom buttons must be rendered')
+    expect(zoomBox.x + zoomBox.width).toBeLessThan(box.x)
+  })
+}
+
+test('at 1280 px the map attribution stays in the bottom right corner of the map', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 })
+  await page.goto('/')
+  const attribution = page.locator('.kart .leaflet-control-attribution')
+  await expect(attribution).toBeVisible()
+  await expect(attribution).toContainText('Kartverket')
+  await expect(attribution).toContainText('Leaflet')
+  await attribution.click({ trial: true, timeout: 2000 })
+  const box = await attribution.boundingBox()
+  const mapBox = await page.locator('.kart').boundingBox()
+  if (!box || !mapBox) throw new Error('The attribution and the map must both be rendered')
+  expect(Math.abs(box.y + box.height - (mapBox.y + mapBox.height))).toBeLessThan(2)
+  expect(Math.abs(box.x + box.width - (mapBox.x + mapBox.width))).toBeLessThan(2)
+})
